@@ -219,7 +219,8 @@ class UniformRandomSampler(ObjectPositionSampler):
             float: sampled x position
         """
         minimum, maximum = self.x_range
-        return self.rng.uniform(high=maximum, low=minimum)
+        sample = self.rng.uniform(high=maximum, low=minimum)
+        return sample
 
     def _sample_y(self):
         """
@@ -229,7 +230,8 @@ class UniformRandomSampler(ObjectPositionSampler):
             float: sampled y position
         """
         minimum, maximum = self.y_range
-        return self.rng.uniform(high=maximum, low=minimum)
+        sample = self.rng.uniform(high=maximum, low=minimum)
+        return sample
 
     def _sample_quat(self):
         """

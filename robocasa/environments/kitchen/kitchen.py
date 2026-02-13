@@ -70,6 +70,10 @@ _ROBOT_POS_OFFSETS: dict[str, list[float]] = {
 }
 
 
+def print_green(text):
+    print(f"\033[92m{text}\033[0m")
+
+
 class Kitchen(ManipulationEnv, metaclass=KitchenEnvMeta):
     """
     Initialized a Base Kitchen environment.
@@ -243,6 +247,7 @@ class Kitchen(ManipulationEnv, metaclass=KitchenEnvMeta):
         translucent_robot=False,
         randomize_cameras=False,
     ):
+        print_green("KitchenEnvMeta.__init__")
         self.init_robot_base_pos = init_robot_base_pos
 
         # object placement initializer

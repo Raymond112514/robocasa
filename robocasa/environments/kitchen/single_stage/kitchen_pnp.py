@@ -99,7 +99,7 @@ class PnPCounterToCab(PnP):
         cfgs.append(
             dict(
                 name="distr_counter",
-                obj_groups="all",
+                obj_groups=["apple", "cup"],
                 placement=dict(
                     fixture=self.counter,
                     sample_region_kwargs=dict(
@@ -114,7 +114,7 @@ class PnPCounterToCab(PnP):
         cfgs.append(
             dict(
                 name="distr_cab",
-                obj_groups="all",
+                obj_groups=["avocado"],
                 placement=dict(
                     fixture=self.cab,
                     size=(1.0, 0.20),
@@ -215,7 +215,7 @@ class PnPCabToCounter(PnP):
         cfgs.append(
             dict(
                 name="distr_counter",
-                obj_groups="all",
+                obj_groups=["apple", "cup"],
                 placement=dict(
                     fixture=self.counter,
                     sample_region_kwargs=dict(
@@ -230,7 +230,7 @@ class PnPCabToCounter(PnP):
         cfgs.append(
             dict(
                 name="distr_cab",
-                obj_groups="all",
+                obj_groups=["avocado"],
                 placement=dict(
                     fixture=self.cab,
                     size=(1.0, 0.20),

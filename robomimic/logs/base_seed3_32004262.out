@@ -1,1881 +1,0 @@
-ROBOMIMIC WARNING(
-    No private macro file found!
-    It is recommended to use a private macro file
-    To setup, run: python /global/home/users/r112358/robocasa/robomimic/robomimic/scripts/setup_macros.py
-)
-
-============= Initialized Observation Utils with Obs Spec =============
-
-using obs modality: low_dim with keys: ['robot0_gripper_qpos', 'robot0_base_to_eef_pos', 'robot0_base_pos', 'robot0_base_quat', 'robot0_base_to_eef_quat']
-using obs modality: rgb with keys: ['robot0_agentview_left_image', 'robot0_eye_in_hand_image', 'robot0_agentview_right_image']
-using obs modality: depth with keys: []
-using obs modality: scan with keys: []
-
-============= Initialized Observation Utils with Obs Spec =============
-
-using obs modality: low_dim with keys: ['robot0_gripper_qpos', 'robot0_base_to_eef_pos', 'robot0_base_pos', 'robot0_base_quat', 'robot0_base_to_eef_quat']
-using obs modality: rgb with keys: ['robot0_agentview_left_image', 'robot0_eye_in_hand_image', 'robot0_agentview_right_image']
-using obs modality: depth with keys: []
-using obs modality: scan with keys: []
-Created GPT_Backbone model with number of parameters: 18906112
-getting language embeddings...
-SequenceDataset: normalizing actions...
-  0%|          | 0/2999 [00:00<?, ?it/s]  0%|          | 2/2999 [00:00<02:47, 17.85it/s]  0%|          | 10/2999 [00:00<01:06, 44.63it/s]  1%|          | 16/2999 [00:00<01:01, 48.52it/s]  1%|          | 21/2999 [00:00<01:16, 39.13it/s]  1%|          | 26/2999 [00:00<01:29, 33.18it/s]  1%|          | 31/2999 [00:00<01:20, 36.81it/s]  1%|          | 36/2999 [00:00<01:16, 38.94it/s]  1%|▏         | 42/2999 [00:01<01:10, 42.18it/s]  2%|▏         | 47/2999 [00:01<01:08, 42.93it/s]  2%|▏         | 52/2999 [00:01<01:14, 39.52it/s]  2%|▏         | 58/2999 [00:01<01:07, 43.71it/s]  2%|▏         | 64/2999 [00:01<01:03, 46.03it/s]  2%|▏         | 69/2999 [00:01<01:08, 42.57it/s]  2%|▏         | 74/2999 [00:01<01:05, 44.43it/s]  3%|▎         | 79/2999 [00:01<01:15, 38.66it/s]  3%|▎         | 84/2999 [00:02<01:27, 33.25it/s]  3%|▎         | 88/2999 [00:02<01:26, 33.80it/s]  3%|▎         | 93/2999 [00:02<01:18, 36.93it/s]  3%|▎         | 99/2999 [00:02<01:09, 41.65it/s]  4%|▎         | 106/2999 [00:02<01:01, 46.71it/s]  4%|▎         | 111/2999 [00:02<01:01, 46.84it/s]  4%|▍         | 116/2999 [00:02<01:07, 42.66it/s]  4%|▍         | 122/2999 [00:02<01:04, 44.78it/s]  4%|▍         | 127/2999 [00:03<01:03, 45.00it/s]  4%|▍         | 133/2999 [00:03<00:58, 48.88it/s]  5%|▍         | 138/2999 [00:03<00:59, 48.39it/s]  5%|▍         | 143/2999 [00:03<01:00, 46.91it/s]  5%|▍         | 149/2999 [00:03<00:56, 50.40it/s]  5%|▌         | 155/2999 [00:03<01:01, 46.38it/s]  5%|▌         | 161/2999 [00:03<00:59, 48.09it/s]  6%|▌         | 166/2999 [00:03<01:04, 44.26it/s]  6%|▌         | 171/2999 [00:04<01:30, 31.31it/s]  6%|▌         | 177/2999 [00:04<01:17, 36.53it/s]  6%|▌         | 182/2999 [00:04<01:13, 38.58it/s]  6%|▋         | 189/2999 [00:04<01:03, 44.27it/s]  6%|▋         | 194/2999 [00:04<01:09, 40.23it/s]  7%|▋         | 202/2999 [00:04<00:57, 48.96it/s]  7%|▋         | 208/2999 [00:04<01:07, 41.39it/s]  7%|▋         | 213/2999 [00:05<01:15, 36.74it/s]  7%|▋         | 220/2999 [00:05<01:03, 43.49it/s]  8%|▊         | 225/2999 [00:05<01:29, 31.00it/s]  8%|▊         | 229/2999 [00:05<01:25, 32.22it/s]  8%|▊         | 234/2999 [00:05<01:19, 34.91it/s]  8%|▊         | 244/2999 [00:05<00:57, 48.23it/s]  8%|▊         | 250/2999 [00:06<01:07, 40.75it/s]  9%|▊         | 255/2999 [00:06<01:10, 38.88it/s]  9%|▊         | 262/2999 [00:06<01:02, 43.54it/s]  9%|▉         | 267/2999 [00:06<01:05, 41.48it/s]  9%|▉         | 273/2999 [00:06<01:01, 44.51it/s]  9%|▉         | 278/2999 [00:06<01:03, 42.97it/s] 10%|▉         | 287/2999 [00:06<00:50, 53.40it/s] 10%|▉         | 293/2999 [00:06<00:52, 51.42it/s] 10%|▉         | 299/2999 [00:07<01:09, 39.09it/s] 10%|█         | 304/2999 [00:07<01:11, 37.70it/s] 10%|█         | 309/2999 [00:07<01:08, 39.03it/s] 11%|█         | 318/2999 [00:07<00:57, 46.65it/s] 11%|█         | 323/2999 [00:07<01:10, 37.77it/s] 11%|█         | 328/2999 [00:07<01:06, 40.30it/s] 11%|█         | 333/2999 [00:08<01:13, 36.47it/s] 11%|█▏        | 341/2999 [00:08<00:58, 45.40it/s] 12%|█▏        | 347/2999 [00:08<01:02, 42.75it/s] 12%|█▏        | 354/2999 [00:08<00:55, 47.86it/s] 12%|█▏        | 360/2999 [00:08<00:52, 49.81it/s] 12%|█▏        | 366/2999 [00:08<00:54, 47.98it/s] 12%|█▏        | 372/2999 [00:08<00:52, 50.22it/s] 13%|█▎        | 380/2999 [00:08<00:46, 56.42it/s] 13%|█▎        | 386/2999 [00:09<00:46, 56.36it/s] 13%|█▎        | 392/2999 [00:09<00:51, 50.65it/s] 13%|█▎        | 398/2999 [00:09<00:57, 45.05it/s] 13%|█▎        | 403/2999 [00:09<01:04, 40.53it/s] 14%|█▎        | 409/2999 [00:09<00:58, 44.05it/s] 14%|█▍        | 414/2999 [00:09<01:00, 42.84it/s] 14%|█▍        | 419/2999 [00:09<00:59, 43.59it/s] 14%|█▍        | 425/2999 [00:10<00:58, 44.27it/s] 14%|█▍        | 431/2999 [00:10<00:56, 45.58it/s] 15%|█▍        | 440/2999 [00:10<00:45, 56.69it/s] 15%|█▍        | 446/2999 [00:10<00:48, 52.79it/s] 15%|█▌        | 452/2999 [00:10<00:49, 50.94it/s] 15%|█▌        | 458/2999 [00:10<00:49, 51.00it/s] 15%|█▌        | 464/2999 [00:10<00:54, 46.85it/s] 16%|█▌        | 473/2999 [00:10<00:48, 52.26it/s] 16%|█▌        | 479/2999 [00:11<00:48, 51.52it/s] 16%|█▌        | 485/2999 [00:11<00:55, 45.25it/s] 16%|█▋        | 492/2999 [00:11<00:51, 48.62it/s] 17%|█▋        | 498/2999 [00:11<00:50, 49.61it/s] 17%|█▋        | 504/2999 [00:11<00:57, 43.51it/s] 17%|█▋        | 509/2999 [00:11<00:57, 43.02it/s] 17%|█▋        | 515/2999 [00:11<00:54, 45.25it/s] 17%|█▋        | 522/2999 [00:11<00:49, 49.54it/s] 18%|█▊        | 529/2999 [00:12<00:47, 51.64it/s] 18%|█▊        | 535/2999 [00:12<00:59, 41.17it/s] 18%|█▊        | 542/2999 [00:12<00:53, 46.15it/s] 18%|█▊        | 548/2999 [00:12<00:50, 48.38it/s] 19%|█▊        | 556/2999 [00:12<00:48, 50.07it/s] 19%|█▊        | 562/2999 [00:12<00:54, 45.03it/s] 19%|█▉        | 567/2999 [00:12<00:56, 42.80it/s] 19%|█▉        | 574/2999 [00:13<00:51, 47.45it/s] 19%|█▉        | 581/2999 [00:13<00:46, 52.35it/s] 20%|█▉        | 587/2999 [00:13<00:44, 54.24it/s] 20%|█▉        | 595/2999 [00:13<00:39, 60.29it/s] 20%|██        | 602/2999 [00:13<00:45, 53.25it/s] 20%|██        | 608/2999 [00:13<00:46, 51.44it/s] 20%|██        | 614/2999 [00:13<00:44, 53.34it/s] 21%|██        | 620/2999 [00:13<00:43, 54.10it/s] 21%|██        | 630/2999 [00:14<00:36, 64.53it/s] 21%|██        | 637/2999 [00:14<00:39, 59.93it/s] 21%|██▏       | 644/2999 [00:14<01:01, 38.04it/s] 22%|██▏       | 649/2999 [00:14<01:04, 36.36it/s] 22%|██▏       | 655/2999 [00:14<00:58, 40.15it/s] 22%|██▏       | 661/2999 [00:15<01:10, 33.16it/s] 22%|██▏       | 665/2999 [00:15<01:08, 34.02it/s] 22%|██▏       | 669/2999 [00:15<01:07, 34.70it/s] 22%|██▏       | 674/2999 [00:15<01:03, 36.41it/s] 23%|██▎       | 678/2999 [00:15<01:05, 35.59it/s] 23%|██▎       | 682/2999 [00:15<01:05, 35.20it/s] 23%|██▎       | 687/2999 [00:15<01:05, 35.40it/s] 23%|██▎       | 691/2999 [00:15<01:04, 35.79it/s] 23%|██▎       | 696/2999 [00:15<00:58, 39.37it/s] 23%|██▎       | 701/2999 [00:16<01:10, 32.51it/s] 24%|██▎       | 708/2999 [00:16<00:56, 40.73it/s] 24%|██▍       | 713/2999 [00:16<01:31, 25.11it/s] 24%|██▍       | 717/2999 [00:16<01:28, 25.81it/s] 24%|██▍       | 723/2999 [00:16<01:20, 28.27it/s] 24%|██▍       | 727/2999 [00:17<01:20, 28.35it/s] 24%|██▍       | 732/2999 [00:17<01:12, 31.21it/s] 25%|██▍       | 737/2999 [00:17<01:09, 32.56it/s] 25%|██▍       | 741/2999 [00:17<01:08, 33.17it/s] 25%|██▌       | 751/2999 [00:17<00:47, 47.33it/s] 25%|██▌       | 757/2999 [00:17<00:45, 48.83it/s] 26%|██▌       | 765/2999 [00:17<00:40, 55.10it/s] 26%|██▌       | 773/2999 [00:17<00:37, 59.84it/s] 26%|██▌       | 780/2999 [00:18<00:37, 58.77it/s] 26%|██▌       | 787/2999 [00:18<00:44, 49.33it/s] 26%|██▋       | 793/2999 [00:18<00:47, 46.64it/s] 27%|██▋       | 798/2999 [00:18<00:46, 46.92it/s] 27%|██▋       | 807/2999 [00:18<00:40, 54.78it/s] 27%|██▋       | 813/2999 [00:18<00:43, 49.70it/s] 27%|██▋       | 819/2999 [00:18<00:44, 49.01it/s] 28%|██▊       | 825/2999 [00:19<00:45, 47.33it/s] 28%|██▊       | 832/2999 [00:19<00:42, 51.49it/s] 28%|██▊       | 838/2999 [00:19<00:47, 45.39it/s] 28%|██▊       | 843/2999 [00:19<00:47, 45.74it/s] 28%|██▊       | 851/2999 [00:19<00:40, 53.27it/s] 29%|██▊       | 858/2999 [00:19<00:55, 38.77it/s] 29%|██▉       | 863/2999 [00:19<00:53, 39.87it/s] 29%|██▉       | 868/2999 [00:20<00:58, 36.68it/s] 29%|██▉       | 876/2999 [00:20<00:49, 42.47it/s] 29%|██▉       | 881/2999 [00:20<00:54, 38.90it/s] 30%|██▉       | 886/2999 [00:20<00:58, 36.01it/s] 30%|██▉       | 892/2999 [00:20<00:51, 40.97it/s] 30%|██▉       | 897/2999 [00:20<00:50, 41.97it/s] 30%|███       | 903/2999 [00:20<00:45, 45.92it/s] 30%|███       | 910/2999 [00:21<00:41, 50.62it/s] 31%|███       | 917/2999 [00:21<00:39, 53.29it/s] 31%|███       | 924/2999 [00:21<00:37, 56.02it/s] 31%|███       | 930/2999 [00:21<00:43, 47.99it/s] 31%|███       | 936/2999 [00:21<00:49, 41.36it/s] 31%|███▏      | 941/2999 [00:21<00:50, 40.49it/s] 32%|███▏      | 948/2999 [00:21<00:44, 46.01it/s] 32%|███▏      | 953/2999 [00:22<00:50, 40.79it/s] 32%|███▏      | 958/2999 [00:22<00:53, 38.18it/s] 32%|███▏      | 965/2999 [00:22<00:45, 44.29it/s] 32%|███▏      | 971/2999 [00:22<00:43, 46.85it/s] 33%|███▎      | 976/2999 [00:22<00:43, 46.56it/s] 33%|███▎      | 981/2999 [00:22<00:44, 45.59it/s] 33%|███▎      | 989/2999 [00:22<00:37, 53.89it/s] 33%|███▎      | 996/2999 [00:22<00:35, 56.35it/s] 33%|███▎      | 1002/2999 [00:22<00:37, 52.76it/s] 34%|███▎      | 1008/2999 [00:23<00:40, 49.52it/s] 34%|███▍      | 1014/2999 [00:23<00:40, 49.11it/s] 34%|███▍      | 1019/2999 [00:23<00:42, 46.19it/s] 34%|███▍      | 1024/2999 [00:23<00:43, 45.79it/s] 34%|███▍      | 1032/2999 [00:23<00:38, 50.65it/s] 35%|███▍      | 1038/2999 [00:23<00:41, 47.60it/s] 35%|███▍      | 1046/2999 [00:23<00:39, 49.14it/s] 35%|███▌      | 1051/2999 [00:24<00:40, 48.05it/s] 35%|███▌      | 1056/2999 [00:24<00:40, 47.97it/s] 35%|███▌      | 1062/2999 [00:24<00:39, 49.14it/s] 36%|███▌      | 1068/2999 [00:24<00:37, 51.06it/s] 36%|███▌      | 1075/2999 [00:24<00:35, 54.00it/s] 36%|███▌      | 1081/2999 [00:24<00:40, 47.06it/s] 36%|███▌      | 1086/2999 [00:24<00:44, 43.38it/s] 36%|███▋      | 1092/2999 [00:24<00:43, 44.29it/s] 37%|███▋      | 1097/2999 [00:24<00:41, 45.47it/s] 37%|███▋      | 1102/2999 [00:25<00:41, 45.75it/s] 37%|███▋      | 1107/2999 [00:25<00:40, 46.24it/s] 37%|███▋      | 1114/2999 [00:25<00:36, 51.52it/s] 37%|███▋      | 1122/2999 [00:25<00:32, 58.59it/s] 38%|███▊      | 1128/2999 [00:25<00:40, 46.49it/s] 38%|███▊      | 1134/2999 [00:25<00:40, 45.93it/s] 38%|███▊      | 1140/2999 [00:25<00:38, 47.97it/s] 38%|███▊      | 1146/2999 [00:26<00:45, 40.62it/s] 38%|███▊      | 1151/2999 [00:26<00:44, 41.52it/s] 39%|███▊      | 1156/2999 [00:26<00:51, 35.60it/s] 39%|███▊      | 1162/2999 [00:26<00:47, 38.56it/s] 39%|███▉      | 1170/2999 [00:26<00:38, 47.18it/s] 39%|███▉      | 1176/2999 [00:26<00:40, 44.99it/s] 39%|███▉      | 1182/2999 [00:26<00:37, 48.47it/s] 40%|███▉      | 1189/2999 [00:26<00:34, 52.27it/s] 40%|███▉      | 1195/2999 [00:27<00:44, 40.62it/s] 40%|████      | 1200/2999 [00:27<00:45, 39.21it/s] 40%|████      | 1205/2999 [00:27<00:46, 38.25it/s] 40%|████      | 1210/2999 [00:27<00:43, 40.82it/s] 41%|████      | 1215/2999 [00:27<00:45, 39.26it/s] 41%|████      | 1221/2999 [00:27<00:43, 40.81it/s] 41%|████      | 1226/2999 [00:27<00:44, 39.72it/s] 41%|████      | 1232/2999 [00:28<00:40, 43.53it/s] 41%|████      | 1237/2999 [00:28<00:42, 40.98it/s] 41%|████▏     | 1243/2999 [00:28<00:40, 43.67it/s] 42%|████▏     | 1250/2999 [00:28<00:35, 49.02it/s] 42%|████▏     | 1258/2999 [00:28<00:32, 53.86it/s] 42%|████▏     | 1264/2999 [00:28<00:34, 50.75it/s] 42%|████▏     | 1270/2999 [00:28<00:37, 46.36it/s] 43%|████▎     | 1276/2999 [00:28<00:35, 48.88it/s] 43%|████▎     | 1282/2999 [00:29<00:37, 45.32it/s] 43%|████▎     | 1287/2999 [00:29<00:37, 45.90it/s] 43%|████▎     | 1292/2999 [00:29<00:39, 43.71it/s] 43%|████▎     | 1299/2999 [00:29<00:36, 46.21it/s] 43%|████▎     | 1304/2999 [00:29<00:39, 42.70it/s] 44%|████▎     | 1310/2999 [00:29<00:37, 44.98it/s] 44%|████▍     | 1315/2999 [00:29<00:38, 43.76it/s] 44%|████▍     | 1320/2999 [00:30<00:43, 38.51it/s] 44%|████▍     | 1324/2999 [00:30<00:45, 37.04it/s] 44%|████▍     | 1328/2999 [00:30<00:47, 35.48it/s] 44%|████▍     | 1334/2999 [00:30<00:44, 37.38it/s] 45%|████▍     | 1342/2999 [00:30<00:36, 45.25it/s] 45%|████▍     | 1348/2999 [00:30<00:33, 48.69it/s] 45%|████▌     | 1356/2999 [00:30<00:29, 56.24it/s] 45%|████▌     | 1362/2999 [00:30<00:33, 49.27it/s] 46%|████▌     | 1368/2999 [00:31<00:31, 51.65it/s] 46%|████▌     | 1374/2999 [00:31<00:34, 46.85it/s] 46%|████▌     | 1380/2999 [00:31<00:32, 50.02it/s] 46%|████▌     | 1386/2999 [00:31<00:31, 51.39it/s] 46%|████▋     | 1392/2999 [00:31<00:36, 43.77it/s] 47%|████▋     | 1397/2999 [00:31<00:42, 38.09it/s] 47%|████▋     | 1403/2999 [00:31<00:38, 41.88it/s] 47%|████▋     | 1408/2999 [00:32<00:39, 40.57it/s] 47%|████▋     | 1413/2999 [00:32<00:38, 41.01it/s] 47%|████▋     | 1419/2999 [00:32<00:38, 41.55it/s] 47%|████▋     | 1424/2999 [00:32<00:42, 37.22it/s] 48%|████▊     | 1428/2999 [00:32<00:43, 35.97it/s] 48%|████▊     | 1435/2999 [00:32<00:38, 40.78it/s] 48%|████▊     | 1440/2999 [00:32<00:38, 40.82it/s] 48%|████▊     | 1445/2999 [00:32<00:37, 41.50it/s] 48%|████▊     | 1450/2999 [00:33<00:36, 41.97it/s] 49%|████▊     | 1455/2999 [00:33<00:39, 38.68it/s] 49%|████▊     | 1459/2999 [00:33<00:40, 38.31it/s] 49%|████▉     | 1464/2999 [00:33<00:42, 35.86it/s] 49%|████▉     | 1468/2999 [00:33<00:43, 35.60it/s] 49%|████▉     | 1475/2999 [00:33<00:37, 40.47it/s] 49%|████▉     | 1480/2999 [00:33<00:36, 41.10it/s] 50%|████▉     | 1485/2999 [00:33<00:35, 42.50it/s] 50%|████▉     | 1493/2999 [00:34<00:39, 37.81it/s] 50%|████▉     | 1497/2999 [00:34<00:39, 38.21it/s] 50%|█████     | 1502/2999 [00:34<00:38, 38.96it/s] 50%|█████     | 1507/2999 [00:34<00:37, 40.10it/s] 50%|█████     | 1513/2999 [00:34<00:33, 44.91it/s] 51%|█████     | 1520/2999 [00:34<00:29, 49.50it/s] 51%|█████     | 1526/2999 [00:34<00:37, 38.93it/s] 51%|█████     | 1533/2999 [00:35<00:36, 39.79it/s] 51%|█████▏    | 1540/2999 [00:35<00:31, 45.96it/s] 52%|█████▏    | 1549/2999 [00:35<00:26, 54.53it/s] 52%|█████▏    | 1555/2999 [00:35<00:30, 47.66it/s] 52%|█████▏    | 1561/2999 [00:35<00:29, 49.44it/s] 52%|█████▏    | 1568/2999 [00:35<00:26, 53.23it/s] 52%|█████▏    | 1574/2999 [00:35<00:29, 47.66it/s] 53%|█████▎    | 1580/2999 [00:36<00:28, 49.34it/s] 53%|█████▎    | 1586/2999 [00:36<00:35, 39.95it/s] 53%|█████▎    | 1591/2999 [00:36<00:37, 37.52it/s] 53%|█████▎    | 1596/2999 [00:36<00:39, 35.69it/s] 53%|█████▎    | 1601/2999 [00:36<00:37, 37.00it/s] 54%|█████▎    | 1608/2999 [00:36<00:32, 42.32it/s] 54%|█████▍    | 1613/2999 [00:36<00:31, 43.72it/s] 54%|█████▍    | 1618/2999 [00:37<00:32, 42.77it/s] 54%|█████▍    | 1626/2999 [00:37<00:26, 51.34it/s] 54%|█████▍    | 1632/2999 [00:37<00:27, 49.28it/s] 55%|█████▍    | 1638/2999 [00:37<00:30, 44.56it/s] 55%|█████▍    | 1644/2999 [00:37<00:28, 47.41it/s] 55%|█████▌    | 1651/2999 [00:37<00:26, 51.58it/s] 55%|█████▌    | 1657/2999 [00:37<00:27, 49.59it/s] 56%|█████▌    | 1666/2999 [00:37<00:22, 59.69it/s] 56%|█████▌    | 1673/2999 [00:38<00:23, 56.62it/s] 56%|█████▌    | 1679/2999 [00:38<00:27, 47.87it/s] 56%|█████▌    | 1685/2999 [00:38<00:30, 43.75it/s] 56%|█████▋    | 1692/2999 [00:38<00:27, 47.58it/s] 57%|█████▋    | 1698/2999 [00:38<00:27, 46.75it/s] 57%|█████▋    | 1703/2999 [00:38<00:29, 43.61it/s] 57%|█████▋    | 1709/2999 [00:38<00:27, 46.47it/s] 57%|█████▋    | 1714/2999 [00:39<00:28, 45.41it/s] 57%|█████▋    | 1721/2999 [00:39<00:27, 47.09it/s] 58%|█████▊    | 1726/2999 [00:39<00:27, 45.72it/s] 58%|█████▊    | 1732/2999 [00:39<00:26, 47.77it/s] 58%|█████▊    | 1740/2999 [00:39<00:23, 54.00it/s] 58%|█████▊    | 1746/2999 [00:39<00:26, 47.89it/s] 58%|█████▊    | 1751/2999 [00:39<00:26, 47.28it/s] 59%|█████▊    | 1758/2999 [00:39<00:24, 50.52it/s] 59%|█████▉    | 1764/2999 [00:39<00:23, 51.53it/s] 59%|█████▉    | 1770/2999 [00:40<00:25, 47.67it/s] 59%|█████▉    | 1776/2999 [00:40<00:24, 49.33it/s] 59%|█████▉    | 1782/2999 [00:40<00:25, 48.12it/s] 60%|█████▉    | 1787/2999 [00:40<00:26, 46.58it/s] 60%|█████▉    | 1797/2999 [00:40<00:21, 56.00it/s] 60%|██████    | 1803/2999 [00:40<00:27, 43.60it/s] 60%|██████    | 1809/2999 [00:40<00:27, 43.95it/s] 60%|██████    | 1814/2999 [00:41<00:31, 37.51it/s] 61%|██████    | 1819/2999 [00:41<00:40, 29.03it/s] 61%|██████    | 1826/2999 [00:41<00:33, 34.75it/s] 61%|██████    | 1831/2999 [00:41<00:33, 34.59it/s] 61%|██████▏   | 1837/2999 [00:41<00:30, 38.19it/s] 61%|██████▏   | 1843/2999 [00:41<00:28, 40.59it/s] 62%|██████▏   | 1849/2999 [00:42<00:27, 42.11it/s] 62%|██████▏   | 1854/2999 [00:42<00:28, 40.23it/s] 62%|██████▏   | 1859/2999 [00:42<00:33, 34.33it/s] 62%|██████▏   | 1863/2999 [00:42<00:32, 35.32it/s] 62%|██████▏   | 1870/2999 [00:42<00:27, 41.07it/s] 63%|██████▎   | 1875/2999 [00:42<00:32, 34.59it/s] 63%|██████▎   | 1884/2999 [00:42<00:24, 46.10it/s] 63%|██████▎   | 1890/2999 [00:43<00:24, 44.46it/s] 63%|██████▎   | 1895/2999 [00:43<00:24, 45.53it/s] 63%|██████▎   | 1900/2999 [00:43<00:26, 40.90it/s] 64%|██████▎   | 1905/2999 [00:43<00:28, 38.85it/s] 64%|██████▎   | 1910/2999 [00:43<00:26, 41.13it/s] 64%|██████▍   | 1918/2999 [00:43<00:22, 48.21it/s] 64%|██████▍   | 1923/2999 [00:43<00:23, 46.05it/s] 64%|██████▍   | 1931/2999 [00:43<00:19, 54.43it/s] 65%|██████▍   | 1937/2999 [00:44<00:21, 50.29it/s] 65%|██████▍   | 1943/2999 [00:44<00:23, 45.89it/s] 65%|██████▍   | 1948/2999 [00:44<00:26, 39.09it/s] 65%|██████▌   | 1953/2999 [00:44<00:26, 40.14it/s] 65%|██████▌   | 1962/2999 [00:44<00:20, 51.25it/s] 66%|██████▌   | 1968/2999 [00:44<00:21, 49.04it/s] 66%|██████▌   | 1974/2999 [00:45<00:24, 41.64it/s] 66%|██████▌   | 1979/2999 [00:45<00:26, 37.88it/s] 66%|██████▌   | 1984/2999 [00:45<00:28, 35.44it/s] 66%|██████▋   | 1990/2999 [00:45<00:28, 35.52it/s] 67%|██████▋   | 1995/2999 [00:45<00:26, 38.11it/s] 67%|██████▋   | 2000/2999 [00:45<00:24, 40.05it/s] 67%|██████▋   | 2005/2999 [00:45<00:27, 35.88it/s] 67%|██████▋   | 2009/2999 [00:46<00:27, 35.74it/s] 67%|██████▋   | 2013/2999 [00:46<00:29, 33.16it/s] 67%|██████▋   | 2019/2999 [00:46<00:25, 38.21it/s] 67%|██████▋   | 2024/2999 [00:46<00:27, 35.55it/s] 68%|██████▊   | 2029/2999 [00:46<00:26, 36.88it/s] 68%|██████▊   | 2035/2999 [00:46<00:23, 41.88it/s] 68%|██████▊   | 2043/2999 [00:46<00:19, 48.97it/s] 68%|██████▊   | 2049/2999 [00:46<00:18, 51.21it/s] 69%|██████▊   | 2056/2999 [00:47<00:29, 32.26it/s] 69%|██████▊   | 2061/2999 [00:47<00:27, 34.38it/s] 69%|██████▉   | 2067/2999 [00:47<00:24, 38.02it/s] 69%|██████▉   | 2078/2999 [00:47<00:18, 48.61it/s] 69%|██████▉   | 2084/2999 [00:47<00:19, 46.55it/s] 70%|██████▉   | 2090/2999 [00:47<00:20, 44.12it/s] 70%|██████▉   | 2096/2999 [00:48<00:19, 46.87it/s] 70%|███████   | 2101/2999 [00:48<00:22, 40.55it/s] 70%|███████   | 2108/2999 [00:48<00:20, 42.72it/s] 70%|███████   | 2114/2999 [00:48<00:19, 46.39it/s] 71%|███████   | 2119/2999 [00:48<00:18, 46.84it/s] 71%|███████   | 2124/2999 [00:48<00:20, 42.34it/s] 71%|███████   | 2129/2999 [00:48<00:21, 40.61it/s] 71%|███████   | 2135/2999 [00:48<00:19, 45.27it/s] 71%|███████▏  | 2141/2999 [00:49<00:17, 48.86it/s] 72%|███████▏  | 2147/2999 [00:49<00:17, 49.29it/s] 72%|███████▏  | 2153/2999 [00:49<00:16, 52.02it/s] 72%|███████▏  | 2159/2999 [00:49<00:17, 47.39it/s] 72%|███████▏  | 2164/2999 [00:49<00:22, 37.83it/s] 72%|███████▏  | 2169/2999 [00:49<00:22, 37.21it/s] 73%|███████▎  | 2175/2999 [00:49<00:20, 39.43it/s] 73%|███████▎  | 2180/2999 [00:50<00:20, 40.43it/s] 73%|███████▎  | 2187/2999 [00:50<00:17, 46.77it/s] 73%|███████▎  | 2192/2999 [00:50<00:18, 42.85it/s] 73%|███████▎  | 2198/2999 [00:50<00:17, 45.86it/s] 73%|███████▎  | 2203/2999 [00:50<00:17, 46.75it/s] 74%|███████▎  | 2209/2999 [00:50<00:16, 49.21it/s] 74%|███████▍  | 2216/2999 [00:50<00:15, 52.02it/s] 74%|███████▍  | 2222/2999 [00:50<00:16, 45.96it/s] 74%|███████▍  | 2227/2999 [00:51<00:18, 42.29it/s] 74%|███████▍  | 2233/2999 [00:51<00:21, 36.47it/s] 75%|███████▍  | 2241/2999 [00:51<00:16, 44.65it/s] 75%|███████▍  | 2246/2999 [00:51<00:16, 45.70it/s] 75%|███████▌  | 2251/2999 [00:51<00:16, 44.43it/s] 75%|███████▌  | 2259/2999 [00:51<00:14, 50.84it/s] 76%|███████▌  | 2265/2999 [00:51<00:14, 50.42it/s] 76%|███████▌  | 2272/2999 [00:51<00:13, 53.87it/s] 76%|███████▌  | 2278/2999 [00:52<00:17, 42.23it/s] 76%|███████▌  | 2284/2999 [00:52<00:15, 45.84it/s] 76%|███████▋  | 2291/2999 [00:52<00:14, 48.90it/s] 77%|███████▋  | 2297/2999 [00:52<00:15, 44.64it/s] 77%|███████▋  | 2304/2999 [00:52<00:14, 49.56it/s] 77%|███████▋  | 2310/2999 [00:52<00:15, 45.56it/s] 77%|███████▋  | 2315/2999 [00:52<00:16, 42.61it/s] 77%|███████▋  | 2322/2999 [00:53<00:14, 45.38it/s] 78%|███████▊  | 2329/2999 [00:53<00:13, 50.05it/s] 78%|███████▊  | 2335/2999 [00:53<00:13, 50.94it/s] 78%|███████▊  | 2343/2999 [00:53<00:11, 55.46it/s] 78%|███████▊  | 2350/2999 [00:53<00:10, 59.18it/s] 79%|███████▊  | 2357/2999 [00:53<00:12, 51.90it/s] 79%|███████▉  | 2363/2999 [00:53<00:12, 49.46it/s] 79%|███████▉  | 2369/2999 [00:53<00:12, 51.51it/s] 79%|███████▉  | 2375/2999 [00:54<00:13, 46.50it/s] 79%|███████▉  | 2381/2999 [00:54<00:12, 48.35it/s] 80%|███████▉  | 2387/2999 [00:54<00:14, 43.32it/s] 80%|███████▉  | 2392/2999 [00:54<00:14, 42.82it/s] 80%|███████▉  | 2399/2999 [00:54<00:12, 48.37it/s] 80%|████████  | 2405/2999 [00:54<00:12, 47.11it/s] 80%|████████  | 2412/2999 [00:54<00:11, 51.98it/s] 81%|████████  | 2418/2999 [00:55<00:15, 36.82it/s] 81%|████████  | 2425/2999 [00:55<00:13, 41.37it/s] 81%|████████  | 2430/2999 [00:55<00:14, 40.20it/s] 81%|████████  | 2436/2999 [00:55<00:12, 44.11it/s] 81%|████████▏ | 2441/2999 [00:55<00:12, 43.57it/s] 82%|████████▏ | 2446/2999 [00:55<00:12, 44.78it/s] 82%|████████▏ | 2451/2999 [00:55<00:12, 45.39it/s] 82%|████████▏ | 2456/2999 [00:56<00:12, 42.19it/s] 82%|████████▏ | 2463/2999 [00:56<00:11, 48.32it/s] 82%|████████▏ | 2469/2999 [00:56<00:13, 38.11it/s] 82%|████████▏ | 2474/2999 [00:56<00:15, 33.69it/s] 83%|████████▎ | 2481/2999 [00:56<00:12, 40.92it/s] 83%|████████▎ | 2486/2999 [00:56<00:13, 39.02it/s] 83%|████████▎ | 2491/2999 [00:56<00:12, 41.38it/s] 83%|████████▎ | 2496/2999 [00:57<00:12, 40.21it/s] 83%|████████▎ | 2502/2999 [00:57<00:11, 44.93it/s] 84%|████████▎ | 2508/2999 [00:57<00:10, 48.27it/s] 84%|████████▍ | 2514/2999 [00:57<00:09, 48.88it/s] 84%|████████▍ | 2520/2999 [00:57<00:11, 42.48it/s] 84%|████████▍ | 2528/2999 [00:57<00:09, 50.41it/s] 84%|████████▍ | 2534/2999 [00:57<00:11, 41.99it/s] 85%|████████▍ | 2539/2999 [00:57<00:10, 41.90it/s] 85%|████████▍ | 2544/2999 [00:58<00:11, 38.82it/s] 85%|████████▍ | 2549/2999 [00:58<00:11, 37.81it/s] 85%|████████▌ | 2553/2999 [00:58<00:13, 32.90it/s] 85%|████████▌ | 2563/2999 [00:58<00:10, 43.22it/s] 86%|████████▌ | 2568/2999 [00:58<00:10, 41.54it/s] 86%|████████▌ | 2576/2999 [00:58<00:08, 47.03it/s] 86%|████████▌ | 2581/2999 [00:58<00:09, 43.82it/s] 86%|████████▌ | 2586/2999 [00:59<00:09, 42.11it/s] 86%|████████▋ | 2591/2999 [00:59<00:10, 37.39it/s] 87%|████████▋ | 2599/2999 [00:59<00:09, 44.05it/s] 87%|████████▋ | 2604/2999 [00:59<00:09, 40.44it/s] 87%|████████▋ | 2609/2999 [00:59<00:09, 42.52it/s] 87%|████████▋ | 2614/2999 [00:59<00:08, 43.79it/s] 87%|████████▋ | 2619/2999 [00:59<00:09, 41.62it/s] 87%|████████▋ | 2624/2999 [01:00<00:12, 30.75it/s] 88%|████████▊ | 2628/2999 [01:00<00:11, 31.90it/s] 88%|████████▊ | 2634/2999 [01:00<00:09, 38.03it/s] 88%|████████▊ | 2639/2999 [01:00<00:09, 38.33it/s] 88%|████████▊ | 2644/2999 [01:00<00:09, 38.58it/s] 88%|████████▊ | 2649/2999 [01:00<00:08, 39.05it/s] 89%|████████▊ | 2655/2999 [01:00<00:07, 43.96it/s] 89%|████████▊ | 2660/2999 [01:00<00:07, 44.65it/s] 89%|████████▉ | 2666/2999 [01:01<00:07, 45.81it/s] 89%|████████▉ | 2672/2999 [01:01<00:06, 49.08it/s] 89%|████████▉ | 2678/2999 [01:01<00:06, 51.80it/s] 89%|████████▉ | 2684/2999 [01:01<00:06, 50.35it/s] 90%|████████▉ | 2690/2999 [01:01<00:06, 45.23it/s] 90%|████████▉ | 2695/2999 [01:01<00:06, 43.57it/s] 90%|█████████ | 2703/2999 [01:01<00:05, 50.50it/s] 90%|█████████ | 2709/2999 [01:01<00:05, 51.78it/s] 91%|█████████ | 2715/2999 [01:02<00:05, 53.40it/s] 91%|█████████ | 2721/2999 [01:02<00:06, 42.93it/s] 91%|█████████ | 2727/2999 [01:02<00:06, 44.87it/s] 91%|█████████ | 2732/2999 [01:02<00:06, 43.62it/s] 91%|█████████▏| 2738/2999 [01:02<00:05, 45.67it/s] 92%|█████████▏| 2745/2999 [01:02<00:05, 49.12it/s] 92%|█████████▏| 2752/2999 [01:02<00:04, 51.08it/s] 92%|█████████▏| 2758/2999 [01:02<00:04, 50.43it/s] 92%|█████████▏| 2764/2999 [01:03<00:06, 38.80it/s] 92%|█████████▏| 2772/2999 [01:03<00:04, 45.42it/s] 93%|█████████▎| 2777/2999 [01:03<00:05, 44.27it/s] 93%|█████████▎| 2782/2999 [01:03<00:04, 44.59it/s] 93%|█████████▎| 2787/2999 [01:03<00:05, 40.08it/s] 93%|█████████▎| 2794/2999 [01:03<00:04, 45.90it/s] 93%|█████████▎| 2801/2999 [01:03<00:03, 50.46it/s] 94%|█████████▎| 2807/2999 [01:04<00:03, 51.30it/s] 94%|█████████▍| 2813/2999 [01:04<00:04, 45.71it/s] 94%|█████████▍| 2819/2999 [01:04<00:05, 34.79it/s] 94%|█████████▍| 2824/2999 [01:04<00:04, 36.91it/s] 94%|█████████▍| 2830/2999 [01:04<00:04, 40.60it/s] 95%|█████████▍| 2835/2999 [01:04<00:04, 39.00it/s] 95%|█████████▍| 2840/2999 [01:04<00:03, 40.74it/s] 95%|█████████▍| 2847/2999 [01:05<00:03, 44.57it/s] 95%|█████████▌| 2853/2999 [01:05<00:03, 47.76it/s] 95%|█████████▌| 2858/2999 [01:05<00:02, 47.08it/s] 95%|█████████▌| 2863/2999 [01:05<00:02, 46.82it/s] 96%|█████████▌| 2868/2999 [01:05<00:03, 39.28it/s] 96%|█████████▌| 2873/2999 [01:05<00:03, 35.10it/s] 96%|█████████▌| 2880/2999 [01:05<00:02, 42.30it/s] 96%|█████████▌| 2885/2999 [01:06<00:02, 40.93it/s] 96%|█████████▋| 2890/2999 [01:06<00:02, 37.44it/s] 96%|█████████▋| 2894/2999 [01:06<00:02, 37.81it/s] 97%|█████████▋| 2899/2999 [01:06<00:02, 37.98it/s] 97%|█████████▋| 2905/2999 [01:06<00:02, 42.38it/s] 97%|█████████▋| 2910/2999 [01:06<00:02, 41.79it/s] 97%|█████████▋| 2915/2999 [01:06<00:02, 41.37it/s] 97%|█████████▋| 2920/2999 [01:06<00:01, 40.14it/s] 98%|█████████▊| 2925/2999 [01:07<00:01, 38.74it/s] 98%|█████████▊| 2932/2999 [01:07<00:01, 46.28it/s] 98%|█████████▊| 2939/2999 [01:07<00:01, 51.06it/s] 98%|█████████▊| 2945/2999 [01:07<00:01, 51.34it/s] 98%|█████████▊| 2951/2999 [01:07<00:01, 38.72it/s] 99%|█████████▊| 2957/2999 [01:07<00:01, 36.38it/s] 99%|█████████▉| 2963/2999 [01:07<00:00, 41.17it/s] 99%|█████████▉| 2971/2999 [01:08<00:00, 46.31it/s] 99%|█████████▉| 2978/2999 [01:08<00:00, 50.26it/s] 99%|█████████▉| 2984/2999 [01:08<00:00, 50.03it/s]100%|█████████▉| 2990/2999 [01:08<00:00, 42.61it/s]100%|█████████▉| 2997/2999 [01:08<00:00, 48.48it/s]100%|██████████| 2999/2999 [01:08<00:00, 43.69it/s]
-Created GPT_Backbone model with number of parameters: 18906112
-Created GPT_Backbone model with number of parameters: 18906112
-Created GPT_Backbone model with number of parameters: 18906112
-Created GPT_Backbone model with number of parameters: 18906112
-Using cuda:0 device
-
-============= Initialized Observation Utils with Obs Spec =============
-
-using obs modality: low_dim with keys: ['robot0_gripper_qpos', 'robot0_base_to_eef_pos', 'robot0_base_pos', 'robot0_base_quat', 'robot0_base_to_eef_quat']
-using obs modality: rgb with keys: ['robot0_agentview_left_image', 'robot0_eye_in_hand_image', 'robot0_agentview_right_image']
-using obs modality: depth with keys: []
-using obs modality: scan with keys: []
-WARNING: mimicgen environments not imported since mimicgen is not installed!
-[92mKitchenEnvMeta.__init__[0m
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-Created environment with name PnPCounterToCab
-Action size is 12
-ROBOMIMIC WARNING(
-    Dataset and installed environment version mismatch!
-    Dataset environment version: 1.5.0
-    Installed environment version: 1.5.2
-)
-env class: <class 'gymnasium.wrappers.common.TimeLimit'>
-gymnasium.Env class: <class 'gymnasium.core.Env'>
-MRO: (<class 'gymnasium.wrappers.common.TimeLimit'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'gymnasium.utils.record_constructor.RecordConstructorArgs'>, <class 'object'>)
-Is instance: True
-env class: <class 'stable_baselines3.common.monitor.Monitor'>
-gymnasium.Env class: <class 'gymnasium.core.Env'>
-MRO: (<class 'stable_baselines3.common.monitor.Monitor'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
-Is instance: True
-
-============= Initialized Observation Utils with Obs Spec =============
-
-using obs modality: low_dim with keys: ['robot0_gripper_qpos', 'robot0_base_to_eef_pos', 'robot0_base_pos', 'robot0_base_quat', 'robot0_base_to_eef_quat']
-using obs modality: rgb with keys: ['robot0_agentview_left_image', 'robot0_eye_in_hand_image', 'robot0_agentview_right_image']
-using obs modality: depth with keys: []
-using obs modality: scan with keys: []
-[92mKitchenEnvMeta.__init__[0m
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-Created environment with name PnPCounterToCab
-Action size is 12
-ROBOMIMIC WARNING(
-    Dataset and installed environment version mismatch!
-    Dataset environment version: 1.5.0
-    Installed environment version: 1.5.2
-)
-env class: <class 'gymnasium.wrappers.common.TimeLimit'>
-gymnasium.Env class: <class 'gymnasium.core.Env'>
-MRO: (<class 'gymnasium.wrappers.common.TimeLimit'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'gymnasium.utils.record_constructor.RecordConstructorArgs'>, <class 'object'>)
-Is instance: True
-env class: <class 'stable_baselines3.common.monitor.Monitor'>
-gymnasium.Env class: <class 'gymnasium.core.Env'>
-MRO: (<class 'stable_baselines3.common.monitor.Monitor'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
-Is instance: True
-
-============= Initialized Observation Utils with Obs Spec =============
-
-using obs modality: low_dim with keys: ['robot0_gripper_qpos', 'robot0_base_to_eef_pos', 'robot0_base_pos', 'robot0_base_quat', 'robot0_base_to_eef_quat']
-using obs modality: rgb with keys: ['robot0_agentview_left_image', 'robot0_eye_in_hand_image', 'robot0_agentview_right_image']
-using obs modality: depth with keys: []
-using obs modality: scan with keys: []
-[92mKitchenEnvMeta.__init__[0m
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-Created environment with name PnPCounterToCab
-Action size is 12
-ROBOMIMIC WARNING(
-    Dataset and installed environment version mismatch!
-    Dataset environment version: 1.5.0
-    Installed environment version: 1.5.2
-)
-env class: <class 'gymnasium.wrappers.common.TimeLimit'>
-gymnasium.Env class: <class 'gymnasium.core.Env'>
-MRO: (<class 'gymnasium.wrappers.common.TimeLimit'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'gymnasium.utils.record_constructor.RecordConstructorArgs'>, <class 'object'>)
-Is instance: True
-env class: <class 'stable_baselines3.common.monitor.Monitor'>
-gymnasium.Env class: <class 'gymnasium.core.Env'>
-MRO: (<class 'stable_baselines3.common.monitor.Monitor'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
-Is instance: True
-
-============= Initialized Observation Utils with Obs Spec =============
-
-using obs modality: low_dim with keys: ['robot0_gripper_qpos', 'robot0_base_to_eef_pos', 'robot0_base_pos', 'robot0_base_quat', 'robot0_base_to_eef_quat']
-using obs modality: rgb with keys: ['robot0_agentview_left_image', 'robot0_eye_in_hand_image', 'robot0_agentview_right_image']
-using obs modality: depth with keys: []
-using obs modality: scan with keys: []
-[92mKitchenEnvMeta.__init__[0m
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-[PnPCounterToCab] Main object groups: ['mushroom']
-[PnPCounterToCab] Counter distractor object groups: ['mug']
-[PnPCounterToCab] Cabinet distractor object groups: ['bowl']
-Created environment with name PnPCounterToCab
-Action size is 12
-ROBOMIMIC WARNING(
-    Dataset and installed environment version mismatch!
-    Dataset environment version: 1.5.0
-    Installed environment version: 1.5.2
-)
-env class: <class 'gymnasium.wrappers.common.TimeLimit'>
-gymnasium.Env class: <class 'gymnasium.core.Env'>
-MRO: (<class 'gymnasium.wrappers.common.TimeLimit'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'gymnasium.utils.record_constructor.RecordConstructorArgs'>, <class 'object'>)
-Is instance: True
-env class: <class 'stable_baselines3.common.monitor.Monitor'>
-gymnasium.Env class: <class 'gymnasium.core.Env'>
-MRO: (<class 'stable_baselines3.common.monitor.Monitor'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
-Is instance: True
-
-============= Initialized Observation Utils with Obs Spec =============
-
-using obs modality: low_dim with keys: ['robot0_gripper_qpos', 'robot0_base_to_eef_pos', 'robot0_base_pos', 'robot0_base_quat', 'robot0_base_to_eef_quat']
-using obs modality: rgb with keys: ['robot0_agentview_left_image', 'robot0_eye_in_hand_image', 'robot0_agentview_right_image']
-using obs modality: depth with keys: []
-using obs modality: scan with keys: []
-Created GPT_Backbone model with number of parameters: 18906112
-getting language embeddings...
-SequenceDataset: normalizing actions...
-  0%|          | 0/2999 [00:00<?, ?it/s] 13%|█▎        | 375/2999 [00:00<00:00, 3742.72it/s] 26%|██▌       | 772/2999 [00:00<00:00, 3875.67it/s] 39%|███▉      | 1169/2999 [00:00<00:00, 3917.87it/s] 52%|█████▏    | 1561/2999 [00:00<00:00, 3895.34it/s] 65%|██████▌   | 1951/2999 [00:00<00:00, 3896.84it/s] 78%|███████▊  | 2346/2999 [00:00<00:00, 3913.64it/s] 91%|█████████▏| 2741/2999 [00:00<00:00, 3922.70it/s]100%|██████████| 2999/2999 [00:00<00:00, 3908.42it/s]
-Created GPT_Backbone model with number of parameters: 18906112
-Created GPT_Backbone model with number of parameters: 18906112
-Created GPT_Backbone model with number of parameters: 18906112
-Created GPT_Backbone model with number of parameters: 18906112
-Evaluated model
-Success flag: [False False False False]
-Success flag: [ True  True False False]
-Success flag: [ True  True  True False]
-Success flag: [False  True False False]
-Success flag: [False False False False]
-Logging to /global/scratch/users/r112358/logs/sac_robocasa/SAC_37
-Episode completed: length=500, reward=-500.000 (total episodes: 1)
-Episode completed: length=500, reward=-500.000 (total episodes: 2)
-Episode completed: length=500, reward=-500.000 (total episodes: 3)
-Episode completed: length=500, reward=-500.000 (total episodes: 4)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 500      |
-|    ep_rew_mean     | -500     |
-|    success_rate    | 0        |
-| time/              |          |
-|    episodes        | 4        |
-|    fps             | 13       |
-|    time_elapsed    | 151      |
-|    total_timesteps | 2000     |
-| train/             |          |
-|    actor_loss      | -75.6    |
-|    critic_loss     | 0.481    |
-|    ent_coef        | 0.225    |
-|    ent_coef_loss   | -12.2    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 4980     |
----------------------------------
-Episode completed: length=259, reward=-258.000 (total episodes: 5)
-Episode completed: length=282, reward=-281.000 (total episodes: 6)
-Episode completed: length=500, reward=-500.000 (total episodes: 7)
-Episode completed: length=500, reward=-500.000 (total episodes: 8)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 443      |
-|    ep_rew_mean     | -442     |
-|    success_rate    | 0.25     |
-| time/              |          |
-|    episodes        | 8        |
-|    fps             | 13       |
-|    time_elapsed    | 302      |
-|    total_timesteps | 4000     |
-| train/             |          |
-|    actor_loss      | -55.6    |
-|    critic_loss     | 0.0671   |
-|    ent_coef        | 0.0503   |
-|    ent_coef_loss   | -24.1    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 9980     |
----------------------------------
-Episode completed: length=283, reward=-282.000 (total episodes: 9)
-Episode completed: length=500, reward=-500.000 (total episodes: 10)
-Episode completed: length=500, reward=-500.000 (total episodes: 11)
-Episode completed: length=500, reward=-500.000 (total episodes: 12)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 444      |
-|    ep_rew_mean     | -443     |
-|    success_rate    | 0.25     |
-| time/              |          |
-|    episodes        | 12       |
-|    fps             | 13       |
-|    time_elapsed    | 451      |
-|    total_timesteps | 6000     |
-| train/             |          |
-|    actor_loss      | -25      |
-|    critic_loss     | 0.00135  |
-|    ent_coef        | 0.0113   |
-|    ent_coef_loss   | -35.6    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 14980    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 13)
-Episode completed: length=500, reward=-500.000 (total episodes: 14)
-Episode completed: length=301, reward=-300.000 (total episodes: 15)
-Episode completed: length=500, reward=-500.000 (total episodes: 16)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 445      |
-|    ep_rew_mean     | -445     |
-|    success_rate    | 0.25     |
-| time/              |          |
-|    episodes        | 16       |
-|    fps             | 13       |
-|    time_elapsed    | 600      |
-|    total_timesteps | 8000     |
-| train/             |          |
-|    actor_loss      | 1.82     |
-|    critic_loss     | 0.0416   |
-|    ent_coef        | 0.00377  |
-|    ent_coef_loss   | 17.3     |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 19980    |
----------------------------------
-Episode completed: length=245, reward=-244.000 (total episodes: 17)
-Episode completed: length=500, reward=-500.000 (total episodes: 18)
-Episode completed: length=272, reward=-271.000 (total episodes: 19)
-Episode completed: length=500, reward=-500.000 (total episodes: 20)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 432      |
-|    ep_rew_mean     | -432     |
-|    success_rate    | 0.3      |
-| time/              |          |
-|    episodes        | 20       |
-|    fps             | 13       |
-|    time_elapsed    | 748      |
-|    total_timesteps | 10000    |
-| train/             |          |
-|    actor_loss      | 20.3     |
-|    critic_loss     | 0.127    |
-|    ent_coef        | 0.00783  |
-|    ent_coef_loss   | 7.23     |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 24980    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 21)
-Episode completed: length=500, reward=-500.000 (total episodes: 22)
-Episode completed: length=500, reward=-500.000 (total episodes: 23)
-Episode completed: length=244, reward=-243.000 (total episodes: 24)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 433      |
-|    ep_rew_mean     | -432     |
-|    success_rate    | 0.292    |
-| time/              |          |
-|    episodes        | 24       |
-|    fps             | 13       |
-|    time_elapsed    | 822      |
-|    total_timesteps | 10976    |
-| train/             |          |
-|    actor_loss      | 25.6     |
-|    critic_loss     | 0.185    |
-|    ent_coef        | 0.0117   |
-|    ent_coef_loss   | 2.34     |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 27420    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 25)
-Episode completed: length=500, reward=-500.000 (total episodes: 26)
-Episode completed: length=500, reward=-500.000 (total episodes: 27)
-Episode completed: length=500, reward=-500.000 (total episodes: 28)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 442      |
-|    ep_rew_mean     | -442     |
-|    success_rate    | 0.25     |
-| time/              |          |
-|    episodes        | 28       |
-|    fps             | 13       |
-|    time_elapsed    | 972      |
-|    total_timesteps | 12976    |
-| train/             |          |
-|    actor_loss      | 32.4     |
-|    critic_loss     | 0.214    |
-|    ent_coef        | 0.0264   |
-|    ent_coef_loss   | 1.64     |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 32420    |
----------------------------------
-Episode completed: length=286, reward=-285.000 (total episodes: 29)
-Episode completed: length=500, reward=-500.000 (total episodes: 30)
-Episode completed: length=500, reward=-500.000 (total episodes: 31)
-Episode completed: length=314, reward=-313.000 (total episodes: 32)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 437      |
-|    ep_rew_mean     | -437     |
-|    success_rate    | 0.281    |
-| time/              |          |
-|    episodes        | 32       |
-|    fps             | 13       |
-|    time_elapsed    | 1106     |
-|    total_timesteps | 14692    |
-| train/             |          |
-|    actor_loss      | 32.5     |
-|    critic_loss     | 0.348    |
-|    ent_coef        | 0.0416   |
-|    ent_coef_loss   | -0.00541 |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 36720    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 33)
-Episode completed: length=278, reward=-277.000 (total episodes: 34)
-Episode completed: length=500, reward=-500.000 (total episodes: 35)
-Episode completed: length=500, reward=-500.000 (total episodes: 36)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 438      |
-|    ep_rew_mean     | -438     |
-|    success_rate    | 0.278    |
-| time/              |          |
-|    episodes        | 36       |
-|    fps             | 13       |
-|    time_elapsed    | 1257     |
-|    total_timesteps | 16692    |
-| train/             |          |
-|    actor_loss      | 27.8     |
-|    critic_loss     | 0.53     |
-|    ent_coef        | 0.0554   |
-|    ent_coef_loss   | 0.255    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 41720    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 37)
-Episode completed: length=500, reward=-500.000 (total episodes: 38)
-Episode completed: length=500, reward=-500.000 (total episodes: 39)
-Episode completed: length=500, reward=-500.000 (total episodes: 40)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 444      |
-|    ep_rew_mean     | -444     |
-|    success_rate    | 0.25     |
-| time/              |          |
-|    episodes        | 40       |
-|    fps             | 13       |
-|    time_elapsed    | 1407     |
-|    total_timesteps | 18692    |
-| train/             |          |
-|    actor_loss      | 19.7     |
-|    critic_loss     | 0.446    |
-|    ent_coef        | 0.0657   |
-|    ent_coef_loss   | 0.128    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 46720    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 41)
-Episode completed: length=500, reward=-500.000 (total episodes: 42)
-Episode completed: length=284, reward=-283.000 (total episodes: 43)
-Episode completed: length=271, reward=-270.000 (total episodes: 44)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 439      |
-|    ep_rew_mean     | -439     |
-|    success_rate    | 0.273    |
-| time/              |          |
-|    episodes        | 44       |
-|    fps             | 5        |
-|    time_elapsed    | 3987     |
-|    total_timesteps | 20304    |
-| train/             |          |
-|    actor_loss      | 16.6     |
-|    critic_loss     | 0.256    |
-|    ent_coef        | 0.0529   |
-|    ent_coef_loss   | -0.432   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 50740    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 45)
-Episode completed: length=500, reward=-500.000 (total episodes: 46)
-Episode completed: length=500, reward=-500.000 (total episodes: 47)
-Episode completed: length=500, reward=-500.000 (total episodes: 48)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 444      |
-|    ep_rew_mean     | -444     |
-|    success_rate    | 0.25     |
-| time/              |          |
-|    episodes        | 48       |
-|    fps             | 5        |
-|    time_elapsed    | 4139     |
-|    total_timesteps | 22304    |
-| train/             |          |
-|    actor_loss      | 16.7     |
-|    critic_loss     | 0.211    |
-|    ent_coef        | 0.0468   |
-|    ent_coef_loss   | 0.46     |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 55740    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 49)
-Episode completed: length=500, reward=-500.000 (total episodes: 50)
-Episode completed: length=500, reward=-500.000 (total episodes: 51)
-Episode completed: length=500, reward=-500.000 (total episodes: 52)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 448      |
-|    ep_rew_mean     | -448     |
-|    success_rate    | 0.231    |
-| time/              |          |
-|    episodes        | 52       |
-|    fps             | 5        |
-|    time_elapsed    | 4290     |
-|    total_timesteps | 24304    |
-| train/             |          |
-|    actor_loss      | 17.6     |
-|    critic_loss     | 0.207    |
-|    ent_coef        | 0.0479   |
-|    ent_coef_loss   | 0.0983   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 60740    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 53)
-Episode completed: length=500, reward=-500.000 (total episodes: 54)
-Episode completed: length=500, reward=-500.000 (total episodes: 55)
-Episode completed: length=500, reward=-500.000 (total episodes: 56)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 452      |
-|    ep_rew_mean     | -452     |
-|    success_rate    | 0.214    |
-| time/              |          |
-|    episodes        | 56       |
-|    fps             | 5        |
-|    time_elapsed    | 4442     |
-|    total_timesteps | 26304    |
-| train/             |          |
-|    actor_loss      | 17.7     |
-|    critic_loss     | 0.201    |
-|    ent_coef        | 0.0488   |
-|    ent_coef_loss   | 0.095    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 65740    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 57)
-Episode completed: length=500, reward=-500.000 (total episodes: 58)
-Episode completed: length=500, reward=-500.000 (total episodes: 59)
-Episode completed: length=500, reward=-500.000 (total episodes: 60)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 455      |
-|    ep_rew_mean     | -455     |
-|    success_rate    | 0.2      |
-| time/              |          |
-|    episodes        | 60       |
-|    fps             | 6        |
-|    time_elapsed    | 4594     |
-|    total_timesteps | 28304    |
-| train/             |          |
-|    actor_loss      | 16.6     |
-|    critic_loss     | 0.231    |
-|    ent_coef        | 0.0499   |
-|    ent_coef_loss   | -0.184   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 70740    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 61)
-Episode completed: length=500, reward=-500.000 (total episodes: 62)
-Episode completed: length=500, reward=-500.000 (total episodes: 63)
-Episode completed: length=500, reward=-500.000 (total episodes: 64)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 458      |
-|    ep_rew_mean     | -458     |
-|    success_rate    | 0.188    |
-| time/              |          |
-|    episodes        | 64       |
-|    fps             | 6        |
-|    time_elapsed    | 4746     |
-|    total_timesteps | 30304    |
-| train/             |          |
-|    actor_loss      | 15.4     |
-|    critic_loss     | 0.253    |
-|    ent_coef        | 0.0512   |
-|    ent_coef_loss   | -0.0758  |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 75740    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 65)
-Episode completed: length=500, reward=-500.000 (total episodes: 66)
-Episode completed: length=500, reward=-500.000 (total episodes: 67)
-Episode completed: length=263, reward=-262.000 (total episodes: 68)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 457      |
-|    ep_rew_mean     | -457     |
-|    success_rate    | 0.191    |
-| time/              |          |
-|    episodes        | 68       |
-|    fps             | 6        |
-|    time_elapsed    | 4856     |
-|    total_timesteps | 31744    |
-| train/             |          |
-|    actor_loss      | 15.2     |
-|    critic_loss     | 0.225    |
-|    ent_coef        | 0.0514   |
-|    ent_coef_loss   | -0.209   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 79340    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 69)
-Episode completed: length=500, reward=-500.000 (total episodes: 70)
-Episode completed: length=500, reward=-500.000 (total episodes: 71)
-Episode completed: length=500, reward=-500.000 (total episodes: 72)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 459      |
-|    ep_rew_mean     | -459     |
-|    success_rate    | 0.181    |
-| time/              |          |
-|    episodes        | 72       |
-|    fps             | 6        |
-|    time_elapsed    | 5007     |
-|    total_timesteps | 33744    |
-| train/             |          |
-|    actor_loss      | 14.6     |
-|    critic_loss     | 0.245    |
-|    ent_coef        | 0.0488   |
-|    ent_coef_loss   | 0.0381   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 84340    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 73)
-Episode completed: length=500, reward=-500.000 (total episodes: 74)
-Episode completed: length=500, reward=-500.000 (total episodes: 75)
-Episode completed: length=268, reward=-267.000 (total episodes: 76)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 459      |
-|    ep_rew_mean     | -458     |
-|    success_rate    | 0.184    |
-| time/              |          |
-|    episodes        | 76       |
-|    fps             | 6        |
-|    time_elapsed    | 5133     |
-|    total_timesteps | 35376    |
-| train/             |          |
-|    actor_loss      | 15       |
-|    critic_loss     | 0.235    |
-|    ent_coef        | 0.0484   |
-|    ent_coef_loss   | -0.34    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 88420    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 77)
-Episode completed: length=254, reward=-253.000 (total episodes: 78)
-Episode completed: length=244, reward=-243.000 (total episodes: 79)
-Episode completed: length=500, reward=-500.000 (total episodes: 80)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 454      |
-|    ep_rew_mean     | -454     |
-|    success_rate    | 0.2      |
-| time/              |          |
-|    episodes        | 80       |
-|    fps             | 7        |
-|    time_elapsed    | 5281     |
-|    total_timesteps | 37304    |
-| train/             |          |
-|    actor_loss      | 16.1     |
-|    critic_loss     | 0.176    |
-|    ent_coef        | 0.0461   |
-|    ent_coef_loss   | -0.0142  |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 93240    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 81)
-Episode completed: length=500, reward=-500.000 (total episodes: 82)
-Episode completed: length=500, reward=-500.000 (total episodes: 83)
-Episode completed: length=275, reward=-274.000 (total episodes: 84)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 454      |
-|    ep_rew_mean     | -454     |
-|    success_rate    | 0.202    |
-| time/              |          |
-|    episodes        | 84       |
-|    fps             | 7        |
-|    time_elapsed    | 5366     |
-|    total_timesteps | 38404    |
-| train/             |          |
-|    actor_loss      | 16.9     |
-|    critic_loss     | 0.171    |
-|    ent_coef        | 0.0465   |
-|    ent_coef_loss   | -0.262   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 96000    |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 85)
-Episode completed: length=500, reward=-500.000 (total episodes: 86)
-Episode completed: length=500, reward=-500.000 (total episodes: 87)
-Episode completed: length=500, reward=-500.000 (total episodes: 88)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 456      |
-|    ep_rew_mean     | -456     |
-|    success_rate    | 0.193    |
-| time/              |          |
-|    episodes        | 88       |
-|    fps             | 5        |
-|    time_elapsed    | 8006     |
-|    total_timesteps | 40404    |
-| train/             |          |
-|    actor_loss      | 18.5     |
-|    critic_loss     | 0.165    |
-|    ent_coef        | 0.0464   |
-|    ent_coef_loss   | -0.137   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 101000   |
----------------------------------
-Episode completed: length=265, reward=-264.000 (total episodes: 89)
-Episode completed: length=245, reward=-244.000 (total episodes: 90)
-Episode completed: length=500, reward=-500.000 (total episodes: 91)
-Episode completed: length=273, reward=-272.000 (total episodes: 92)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 450      |
-|    ep_rew_mean     | -450     |
-|    success_rate    | 0.217    |
-| time/              |          |
-|    episodes        | 92       |
-|    fps             | 5        |
-|    time_elapsed    | 8140     |
-|    total_timesteps | 42144    |
-| train/             |          |
-|    actor_loss      | 18.6     |
-|    critic_loss     | 0.217    |
-|    ent_coef        | 0.0504   |
-|    ent_coef_loss   | 0.333    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 105340   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 93)
-Episode completed: length=279, reward=-278.000 (total episodes: 94)
-Episode completed: length=275, reward=-274.000 (total episodes: 95)
-Episode completed: length=500, reward=-500.000 (total episodes: 96)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 448      |
-|    ep_rew_mean     | -447     |
-|    success_rate    | 0.229    |
-| time/              |          |
-|    episodes        | 96       |
-|    fps             | 5        |
-|    time_elapsed    | 8263     |
-|    total_timesteps | 43744    |
-| train/             |          |
-|    actor_loss      | 18       |
-|    critic_loss     | 0.232    |
-|    ent_coef        | 0.0531   |
-|    ent_coef_loss   | -0.291   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 109340   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 97)
-Episode completed: length=500, reward=-500.000 (total episodes: 98)
-Episode completed: length=277, reward=-276.000 (total episodes: 99)
-Episode completed: length=500, reward=-500.000 (total episodes: 100)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 447      |
-|    ep_rew_mean     | -447     |
-|    success_rate    | 0.23     |
-| time/              |          |
-|    episodes        | 100      |
-|    fps             | 5        |
-|    time_elapsed    | 8398     |
-|    total_timesteps | 45452    |
-| train/             |          |
-|    actor_loss      | 17.6     |
-|    critic_loss     | 0.202    |
-|    ent_coef        | 0.0509   |
-|    ent_coef_loss   | -0.105   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 113620   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 101)
-Episode completed: length=500, reward=-500.000 (total episodes: 102)
-Episode completed: length=500, reward=-500.000 (total episodes: 103)
-Episode completed: length=500, reward=-500.000 (total episodes: 104)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 447      |
-|    ep_rew_mean     | -447     |
-|    success_rate    | 0.23     |
-| time/              |          |
-|    episodes        | 104      |
-|    fps             | 5        |
-|    time_elapsed    | 8551     |
-|    total_timesteps | 47452    |
-| train/             |          |
-|    actor_loss      | 19.4     |
-|    critic_loss     | 0.19     |
-|    ent_coef        | 0.0455   |
-|    ent_coef_loss   | -0.0817  |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 118620   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 105)
-Episode completed: length=500, reward=-500.000 (total episodes: 106)
-Episode completed: length=500, reward=-500.000 (total episodes: 107)
-Episode completed: length=500, reward=-500.000 (total episodes: 108)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 452      |
-|    ep_rew_mean     | -452     |
-|    success_rate    | 0.21     |
-| time/              |          |
-|    episodes        | 108      |
-|    fps             | 5        |
-|    time_elapsed    | 8705     |
-|    total_timesteps | 49452    |
-| train/             |          |
-|    actor_loss      | 22.1     |
-|    critic_loss     | 0.226    |
-|    ent_coef        | 0.0435   |
-|    ent_coef_loss   | -0.37    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 123620   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 109)
-Episode completed: length=500, reward=-500.000 (total episodes: 110)
-Episode completed: length=500, reward=-500.000 (total episodes: 111)
-Episode completed: length=500, reward=-500.000 (total episodes: 112)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 454      |
-|    ep_rew_mean     | -454     |
-|    success_rate    | 0.2      |
-| time/              |          |
-|    episodes        | 112      |
-|    fps             | 5        |
-|    time_elapsed    | 8855     |
-|    total_timesteps | 51452    |
-| train/             |          |
-|    actor_loss      | 23.5     |
-|    critic_loss     | 0.231    |
-|    ent_coef        | 0.0478   |
-|    ent_coef_loss   | 0.239    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 128620   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 113)
-Episode completed: length=500, reward=-500.000 (total episodes: 114)
-Episode completed: length=500, reward=-500.000 (total episodes: 115)
-Episode completed: length=500, reward=-500.000 (total episodes: 116)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 456      |
-|    ep_rew_mean     | -456     |
-|    success_rate    | 0.19     |
-| time/              |          |
-|    episodes        | 116      |
-|    fps             | 5        |
-|    time_elapsed    | 9009     |
-|    total_timesteps | 53452    |
-| train/             |          |
-|    actor_loss      | 23.9     |
-|    critic_loss     | 0.231    |
-|    ent_coef        | 0.0489   |
-|    ent_coef_loss   | 0.199    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 133620   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 117)
-Episode completed: length=500, reward=-500.000 (total episodes: 118)
-Episode completed: length=500, reward=-500.000 (total episodes: 119)
-Episode completed: length=500, reward=-500.000 (total episodes: 120)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 461      |
-|    ep_rew_mean     | -461     |
-|    success_rate    | 0.17     |
-| time/              |          |
-|    episodes        | 120      |
-|    fps             | 6        |
-|    time_elapsed    | 9166     |
-|    total_timesteps | 55452    |
-| train/             |          |
-|    actor_loss      | 23.6     |
-|    critic_loss     | 0.22     |
-|    ent_coef        | 0.0501   |
-|    ent_coef_loss   | 0.0997   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 138620   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 121)
-Episode completed: length=500, reward=-500.000 (total episodes: 122)
-Episode completed: length=500, reward=-500.000 (total episodes: 123)
-Episode completed: length=500, reward=-500.000 (total episodes: 124)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 464      |
-|    ep_rew_mean     | -463     |
-|    success_rate    | 0.16     |
-| time/              |          |
-|    episodes        | 124      |
-|    fps             | 6        |
-|    time_elapsed    | 9316     |
-|    total_timesteps | 57452    |
-| train/             |          |
-|    actor_loss      | 24.5     |
-|    critic_loss     | 0.207    |
-|    ent_coef        | 0.0458   |
-|    ent_coef_loss   | 0.142    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 143620   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 125)
-Episode completed: length=500, reward=-500.000 (total episodes: 126)
-Episode completed: length=500, reward=-500.000 (total episodes: 127)
-Episode completed: length=500, reward=-500.000 (total episodes: 128)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 464      |
-|    ep_rew_mean     | -463     |
-|    success_rate    | 0.16     |
-| time/              |          |
-|    episodes        | 128      |
-|    fps             | 6        |
-|    time_elapsed    | 9471     |
-|    total_timesteps | 59452    |
-| train/             |          |
-|    actor_loss      | 26.1     |
-|    critic_loss     | 0.19     |
-|    ent_coef        | 0.0446   |
-|    ent_coef_loss   | -0.155   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 148620   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 129)
-Episode completed: length=500, reward=-500.000 (total episodes: 130)
-Episode completed: length=500, reward=-500.000 (total episodes: 131)
-Episode completed: length=500, reward=-500.000 (total episodes: 132)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 468      |
-|    ep_rew_mean     | -467     |
-|    success_rate    | 0.14     |
-| time/              |          |
-|    episodes        | 132      |
-|    fps             | 5        |
-|    time_elapsed    | 12099    |
-|    total_timesteps | 61452    |
-| train/             |          |
-|    actor_loss      | 27.9     |
-|    critic_loss     | 0.187    |
-|    ent_coef        | 0.0448   |
-|    ent_coef_loss   | -0.377   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 153620   |
----------------------------------
-Episode completed: length=280, reward=-279.000 (total episodes: 133)
-Episode completed: length=500, reward=-500.000 (total episodes: 134)
-Episode completed: length=267, reward=-266.000 (total episodes: 135)
-Episode completed: length=250, reward=-249.000 (total episodes: 136)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 463      |
-|    ep_rew_mean     | -463     |
-|    success_rate    | 0.16     |
-| time/              |          |
-|    episodes        | 136      |
-|    fps             | 5        |
-|    time_elapsed    | 12174    |
-|    total_timesteps | 62452    |
-| train/             |          |
-|    actor_loss      | 28.4     |
-|    critic_loss     | 0.182    |
-|    ent_coef        | 0.0452   |
-|    ent_coef_loss   | -0.0615  |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 156120   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 137)
-Episode completed: length=500, reward=-500.000 (total episodes: 138)
-Episode completed: length=500, reward=-500.000 (total episodes: 139)
-Episode completed: length=500, reward=-500.000 (total episodes: 140)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 463      |
-|    ep_rew_mean     | -463     |
-|    success_rate    | 0.16     |
-| time/              |          |
-|    episodes        | 140      |
-|    fps             | 5        |
-|    time_elapsed    | 12322    |
-|    total_timesteps | 64452    |
-| train/             |          |
-|    actor_loss      | 28.9     |
-|    critic_loss     | 0.193    |
-|    ent_coef        | 0.0476   |
-|    ent_coef_loss   | 0.0393   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 161120   |
----------------------------------
-Episode completed: length=319, reward=-318.000 (total episodes: 141)
-Episode completed: length=500, reward=-500.000 (total episodes: 142)
-Episode completed: length=500, reward=-500.000 (total episodes: 143)
-Episode completed: length=500, reward=-500.000 (total episodes: 144)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 465      |
-|    ep_rew_mean     | -465     |
-|    success_rate    | 0.15     |
-| time/              |          |
-|    episodes        | 144      |
-|    fps             | 5        |
-|    time_elapsed    | 12465    |
-|    total_timesteps | 66452    |
-| train/             |          |
-|    actor_loss      | 29.1     |
-|    critic_loss     | 0.193    |
-|    ent_coef        | 0.0474   |
-|    ent_coef_loss   | -0.183   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 166120   |
----------------------------------
-Episode completed: length=311, reward=-310.000 (total episodes: 145)
-Episode completed: length=500, reward=-500.000 (total episodes: 146)
-Episode completed: length=500, reward=-500.000 (total episodes: 147)
-Episode completed: length=500, reward=-500.000 (total episodes: 148)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 463      |
-|    ep_rew_mean     | -463     |
-|    success_rate    | 0.16     |
-| time/              |          |
-|    episodes        | 148      |
-|    fps             | 5        |
-|    time_elapsed    | 12606    |
-|    total_timesteps | 68452    |
-| train/             |          |
-|    actor_loss      | 29.8     |
-|    critic_loss     | 0.198    |
-|    ent_coef        | 0.0439   |
-|    ent_coef_loss   | -0.212   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 171120   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 149)
-Episode completed: length=500, reward=-500.000 (total episodes: 150)
-Episode completed: length=500, reward=-500.000 (total episodes: 151)
-Episode completed: length=500, reward=-500.000 (total episodes: 152)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 463      |
-|    ep_rew_mean     | -463     |
-|    success_rate    | 0.16     |
-| time/              |          |
-|    episodes        | 152      |
-|    fps             | 5        |
-|    time_elapsed    | 12746    |
-|    total_timesteps | 70452    |
-| train/             |          |
-|    actor_loss      | 31.8     |
-|    critic_loss     | 0.167    |
-|    ent_coef        | 0.0404   |
-|    ent_coef_loss   | -0.129   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 176120   |
----------------------------------
-Episode completed: length=337, reward=-336.000 (total episodes: 153)
-Episode completed: length=500, reward=-500.000 (total episodes: 154)
-Episode completed: length=347, reward=-346.000 (total episodes: 155)
-Episode completed: length=283, reward=-282.000 (total episodes: 156)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 458      |
-|    ep_rew_mean     | -458     |
-|    success_rate    | 0.19     |
-| time/              |          |
-|    episodes        | 156      |
-|    fps             | 5        |
-|    time_elapsed    | 12827    |
-|    total_timesteps | 71584    |
-| train/             |          |
-|    actor_loss      | 33       |
-|    critic_loss     | 0.248    |
-|    ent_coef        | 0.0398   |
-|    ent_coef_loss   | -0.254   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 178940   |
----------------------------------
-Episode completed: length=344, reward=-343.000 (total episodes: 157)
-Episode completed: length=309, reward=-308.000 (total episodes: 158)
-Episode completed: length=500, reward=-500.000 (total episodes: 159)
-Episode completed: length=500, reward=-500.000 (total episodes: 160)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 455      |
-|    ep_rew_mean     | -454     |
-|    success_rate    | 0.21     |
-| time/              |          |
-|    episodes        | 160      |
-|    fps             | 5        |
-|    time_elapsed    | 12927    |
-|    total_timesteps | 73008    |
-| train/             |          |
-|    actor_loss      | 33.9     |
-|    critic_loss     | 0.244    |
-|    ent_coef        | 0.0408   |
-|    ent_coef_loss   | 0.203    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 182500   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 161)
-Episode completed: length=500, reward=-500.000 (total episodes: 162)
-Episode completed: length=500, reward=-500.000 (total episodes: 163)
-Episode completed: length=500, reward=-500.000 (total episodes: 164)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 455      |
-|    ep_rew_mean     | -454     |
-|    success_rate    | 0.21     |
-| time/              |          |
-|    episodes        | 164      |
-|    fps             | 5        |
-|    time_elapsed    | 13068    |
-|    total_timesteps | 75008    |
-| train/             |          |
-|    actor_loss      | 34       |
-|    critic_loss     | 0.232    |
-|    ent_coef        | 0.0434   |
-|    ent_coef_loss   | -0.158   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 187500   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 165)
-Episode completed: length=500, reward=-500.000 (total episodes: 166)
-Episode completed: length=500, reward=-500.000 (total episodes: 167)
-Episode completed: length=500, reward=-500.000 (total episodes: 168)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 457      |
-|    ep_rew_mean     | -457     |
-|    success_rate    | 0.2      |
-| time/              |          |
-|    episodes        | 168      |
-|    fps             | 5        |
-|    time_elapsed    | 13210    |
-|    total_timesteps | 77008    |
-| train/             |          |
-|    actor_loss      | 34       |
-|    critic_loss     | 0.233    |
-|    ent_coef        | 0.0437   |
-|    ent_coef_loss   | 0.209    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 192500   |
----------------------------------
-Episode completed: length=310, reward=-309.000 (total episodes: 169)
-Episode completed: length=267, reward=-266.000 (total episodes: 170)
-Episode completed: length=500, reward=-500.000 (total episodes: 171)
-Episode completed: length=500, reward=-500.000 (total episodes: 172)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 453      |
-|    ep_rew_mean     | -453     |
-|    success_rate    | 0.22     |
-| time/              |          |
-|    episodes        | 172      |
-|    fps             | 5        |
-|    time_elapsed    | 13352    |
-|    total_timesteps | 79008    |
-| train/             |          |
-|    actor_loss      | 34.2     |
-|    critic_loss     | 0.212    |
-|    ent_coef        | 0.0417   |
-|    ent_coef_loss   | -0.114   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 197500   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 173)
-Episode completed: length=500, reward=-500.000 (total episodes: 174)
-Episode completed: length=500, reward=-500.000 (total episodes: 175)
-Episode completed: length=500, reward=-500.000 (total episodes: 176)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 455      |
-|    ep_rew_mean     | -455     |
-|    success_rate    | 0.21     |
-| time/              |          |
-|    episodes        | 176      |
-|    fps             | 5        |
-|    time_elapsed    | 15965    |
-|    total_timesteps | 81008    |
-| train/             |          |
-|    actor_loss      | 35.1     |
-|    critic_loss     | 0.232    |
-|    ent_coef        | 0.0408   |
-|    ent_coef_loss   | -0.432   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 202500   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 177)
-Episode completed: length=500, reward=-500.000 (total episodes: 178)
-Episode completed: length=500, reward=-500.000 (total episodes: 179)
-Episode completed: length=500, reward=-500.000 (total episodes: 180)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 460      |
-|    ep_rew_mean     | -460     |
-|    success_rate    | 0.19     |
-| time/              |          |
-|    episodes        | 180      |
-|    fps             | 5        |
-|    time_elapsed    | 16117    |
-|    total_timesteps | 83008    |
-| train/             |          |
-|    actor_loss      | 35.2     |
-|    critic_loss     | 0.241    |
-|    ent_coef        | 0.0428   |
-|    ent_coef_loss   | 0.0334   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 207500   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 181)
-Episode completed: length=500, reward=-500.000 (total episodes: 182)
-Episode completed: length=254, reward=-253.000 (total episodes: 183)
-Episode completed: length=500, reward=-500.000 (total episodes: 184)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 460      |
-|    ep_rew_mean     | -460     |
-|    success_rate    | 0.19     |
-| time/              |          |
-|    episodes        | 184      |
-|    fps             | 5        |
-|    time_elapsed    | 16261    |
-|    total_timesteps | 84944    |
-| train/             |          |
-|    actor_loss      | 34.8     |
-|    critic_loss     | 0.264    |
-|    ent_coef        | 0.0448   |
-|    ent_coef_loss   | -0.304   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 212340   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 185)
-Episode completed: length=500, reward=-500.000 (total episodes: 186)
-Episode completed: length=500, reward=-500.000 (total episodes: 187)
-Episode completed: length=500, reward=-500.000 (total episodes: 188)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 460      |
-|    ep_rew_mean     | -460     |
-|    success_rate    | 0.19     |
-| time/              |          |
-|    episodes        | 188      |
-|    fps             | 5        |
-|    time_elapsed    | 16409    |
-|    total_timesteps | 86944    |
-| train/             |          |
-|    actor_loss      | 34.2     |
-|    critic_loss     | 0.211    |
-|    ent_coef        | 0.0432   |
-|    ent_coef_loss   | 0.269    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 217340   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 189)
-Episode completed: length=500, reward=-500.000 (total episodes: 190)
-Episode completed: length=274, reward=-273.000 (total episodes: 191)
-Episode completed: length=301, reward=-300.000 (total episodes: 192)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 463      |
-|    ep_rew_mean     | -463     |
-|    success_rate    | 0.18     |
-| time/              |          |
-|    episodes        | 192      |
-|    fps             | 5        |
-|    time_elapsed    | 16499    |
-|    total_timesteps | 88148    |
-| train/             |          |
-|    actor_loss      | 34.3     |
-|    critic_loss     | 0.235    |
-|    ent_coef        | 0.042    |
-|    ent_coef_loss   | -0.392   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 220360   |
----------------------------------
-Episode completed: length=287, reward=-286.000 (total episodes: 193)
-Episode completed: length=287, reward=-286.000 (total episodes: 194)
-Episode completed: length=500, reward=-500.000 (total episodes: 195)
-Episode completed: length=500, reward=-500.000 (total episodes: 196)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 463      |
-|    ep_rew_mean     | -463     |
-|    success_rate    | 0.18     |
-| time/              |          |
-|    episodes        | 196      |
-|    fps             | 5        |
-|    time_elapsed    | 16637    |
-|    total_timesteps | 90000    |
-| train/             |          |
-|    actor_loss      | 35.7     |
-|    critic_loss     | 0.205    |
-|    ent_coef        | 0.0394   |
-|    ent_coef_loss   | -0.0939  |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 224980   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 197)
-Episode completed: length=311, reward=-310.000 (total episodes: 198)
-Episode completed: length=283, reward=-282.000 (total episodes: 199)
-Episode completed: length=500, reward=-500.000 (total episodes: 200)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 461      |
-|    ep_rew_mean     | -461     |
-|    success_rate    | 0.19     |
-| time/              |          |
-|    episodes        | 200      |
-|    fps             | 5        |
-|    time_elapsed    | 16736    |
-|    total_timesteps | 91304    |
-| train/             |          |
-|    actor_loss      | 36.2     |
-|    critic_loss     | 0.282    |
-|    ent_coef        | 0.0398   |
-|    ent_coef_loss   | -0.335   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 228240   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 201)
-Episode completed: length=265, reward=-264.000 (total episodes: 202)
-Episode completed: length=500, reward=-500.000 (total episodes: 203)
-Episode completed: length=500, reward=-500.000 (total episodes: 204)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 459      |
-|    ep_rew_mean     | -459     |
-|    success_rate    | 0.2      |
-| time/              |          |
-|    episodes        | 204      |
-|    fps             | 5        |
-|    time_elapsed    | 16898    |
-|    total_timesteps | 93304    |
-| train/             |          |
-|    actor_loss      | 36.6     |
-|    critic_loss     | 0.251    |
-|    ent_coef        | 0.0423   |
-|    ent_coef_loss   | -0.0825  |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 233240   |
----------------------------------
-Episode completed: length=288, reward=-287.000 (total episodes: 205)
-Episode completed: length=500, reward=-500.000 (total episodes: 206)
-Episode completed: length=262, reward=-261.000 (total episodes: 207)
-Episode completed: length=500, reward=-500.000 (total episodes: 208)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 454      |
-|    ep_rew_mean     | -454     |
-|    success_rate    | 0.22     |
-| time/              |          |
-|    episodes        | 208      |
-|    fps             | 5        |
-|    time_elapsed    | 17016    |
-|    total_timesteps | 94848    |
-| train/             |          |
-|    actor_loss      | 36.5     |
-|    critic_loss     | 0.242    |
-|    ent_coef        | 0.0429   |
-|    ent_coef_loss   | -0.208   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 237100   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 209)
-Episode completed: length=500, reward=-500.000 (total episodes: 210)
-Episode completed: length=322, reward=-321.000 (total episodes: 211)
-Episode completed: length=500, reward=-500.000 (total episodes: 212)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 453      |
-|    ep_rew_mean     | -452     |
-|    success_rate    | 0.23     |
-| time/              |          |
-|    episodes        | 212      |
-|    fps             | 5        |
-|    time_elapsed    | 17149    |
-|    total_timesteps | 96540    |
-| train/             |          |
-|    actor_loss      | 36.3     |
-|    critic_loss     | 0.344    |
-|    ent_coef        | 0.0438   |
-|    ent_coef_loss   | 0.156    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 241340   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 213)
-Episode completed: length=500, reward=-500.000 (total episodes: 214)
-Episode completed: length=500, reward=-500.000 (total episodes: 215)
-Episode completed: length=500, reward=-500.000 (total episodes: 216)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 453      |
-|    ep_rew_mean     | -452     |
-|    success_rate    | 0.23     |
-| time/              |          |
-|    episodes        | 216      |
-|    fps             | 5        |
-|    time_elapsed    | 17300    |
-|    total_timesteps | 98540    |
-| train/             |          |
-|    actor_loss      | 36.2     |
-|    critic_loss     | 0.274    |
-|    ent_coef        | 0.0446   |
-|    ent_coef_loss   | -0.132   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 246340   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 217)
-Episode completed: length=500, reward=-500.000 (total episodes: 218)
-Episode completed: length=500, reward=-500.000 (total episodes: 219)
-Episode completed: length=500, reward=-500.000 (total episodes: 220)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 453      |
-|    ep_rew_mean     | -452     |
-|    success_rate    | 0.23     |
-| time/              |          |
-|    episodes        | 220      |
-|    fps             | 5        |
-|    time_elapsed    | 19896    |
-|    total_timesteps | 100540   |
-| train/             |          |
-|    actor_loss      | 36       |
-|    critic_loss     | 0.288    |
-|    ent_coef        | 0.0454   |
-|    ent_coef_loss   | -0.0555  |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 251340   |
----------------------------------
-Episode completed: length=327, reward=-326.000 (total episodes: 221)
-Episode completed: length=500, reward=-500.000 (total episodes: 222)
-Episode completed: length=500, reward=-500.000 (total episodes: 223)
-Episode completed: length=500, reward=-500.000 (total episodes: 224)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 451      |
-|    ep_rew_mean     | -451     |
-|    success_rate    | 0.24     |
-| time/              |          |
-|    episodes        | 224      |
-|    fps             | 5        |
-|    time_elapsed    | 20037    |
-|    total_timesteps | 102540   |
-| train/             |          |
-|    actor_loss      | 36.2     |
-|    critic_loss     | 0.268    |
-|    ent_coef        | 0.0438   |
-|    ent_coef_loss   | 0.189    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 256340   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 225)
-Episode completed: length=500, reward=-500.000 (total episodes: 226)
-Episode completed: length=500, reward=-500.000 (total episodes: 227)
-Episode completed: length=500, reward=-500.000 (total episodes: 228)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 451      |
-|    ep_rew_mean     | -451     |
-|    success_rate    | 0.24     |
-| time/              |          |
-|    episodes        | 228      |
-|    fps             | 5        |
-|    time_elapsed    | 20182    |
-|    total_timesteps | 104540   |
-| train/             |          |
-|    actor_loss      | 37.1     |
-|    critic_loss     | 0.243    |
-|    ent_coef        | 0.0423   |
-|    ent_coef_loss   | -0.167   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 261340   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 229)
-Episode completed: length=500, reward=-500.000 (total episodes: 230)
-Episode completed: length=500, reward=-500.000 (total episodes: 231)
-Episode completed: length=500, reward=-500.000 (total episodes: 232)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 451      |
-|    ep_rew_mean     | -451     |
-|    success_rate    | 0.24     |
-| time/              |          |
-|    episodes        | 232      |
-|    fps             | 5        |
-|    time_elapsed    | 20326    |
-|    total_timesteps | 106540   |
-| train/             |          |
-|    actor_loss      | 37.9     |
-|    critic_loss     | 0.239    |
-|    ent_coef        | 0.0418   |
-|    ent_coef_loss   | 0.234    |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 266340   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 233)
-Episode completed: length=289, reward=-288.000 (total episodes: 234)
-Episode completed: length=311, reward=-310.000 (total episodes: 235)
-Episode completed: length=500, reward=-500.000 (total episodes: 236)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 454      |
-|    ep_rew_mean     | -454     |
-|    success_rate    | 0.23     |
-| time/              |          |
-|    episodes        | 236      |
-|    fps             | 5        |
-|    time_elapsed    | 20436    |
-|    total_timesteps | 108000   |
-| train/             |          |
-|    actor_loss      | 38.1     |
-|    critic_loss     | 0.254    |
-|    ent_coef        | 0.0428   |
-|    ent_coef_loss   | -0.0777  |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 269980   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 237)
-Episode completed: length=281, reward=-280.000 (total episodes: 238)
-Episode completed: length=251, reward=-250.000 (total episodes: 239)
-Episode completed: length=500, reward=-500.000 (total episodes: 240)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 449      |
-|    ep_rew_mean     | -449     |
-|    success_rate    | 0.25     |
-| time/              |          |
-|    episodes        | 240      |
-|    fps             | 5        |
-|    time_elapsed    | 20566    |
-|    total_timesteps | 109784   |
-| train/             |          |
-|    actor_loss      | 38.6     |
-|    critic_loss     | 0.243    |
-|    ent_coef        | 0.0434   |
-|    ent_coef_loss   | -0.282   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 274440   |
----------------------------------
-Episode completed: length=500, reward=-500.000 (total episodes: 241)
-Episode completed: length=338, reward=-337.000 (total episodes: 242)
-Episode completed: length=500, reward=-500.000 (total episodes: 243)
-Episode completed: length=300, reward=-299.000 (total episodes: 244)
----------------------------------
-| rollout/           |          |
-|    ep_len_mean     | 447      |
-|    ep_rew_mean     | -447     |
-|    success_rate    | 0.26     |
-| time/              |          |
-|    episodes        | 244      |
-|    fps             | 5        |
-|    time_elapsed    | 20678    |
-|    total_timesteps | 111336   |
-| train/             |          |
-|    actor_loss      | 38.7     |
-|    critic_loss     | 0.244    |
-|    ent_coef        | 0.043    |
-|    ent_coef_loss   | -0.306   |
-|    learning_rate   | 0.0003   |
-|    n_updates       | 278320   |
----------------------------------

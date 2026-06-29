@@ -29,13 +29,27 @@ class PnPCounterToCab(PnP):
         cab_id (str): The cabinet fixture id to place the object.
 
         obj_groups (str): Object groups to sample the target object from.
+        
+        distr_counter_obj_groups (list): Object groups for the counter distractor.
+            Defaults to ["apple", "avocado"].
+            
+        distr_cab_obj_groups (list): Object groups for the cabinet distractor.
+            Defaults to ["cup"].
     """
 
     def __init__(
-        self, cab_id=FixtureType.CABINET_TOP, obj_groups="all", *args, **kwargs
+        self, 
+        cab_id=FixtureType.CABINET_TOP, 
+        obj_groups="all", 
+        distr_counter_obj_groups=None,
+        distr_cab_obj_groups=None,
+        *args, 
+        **kwargs
     ):
 
         self.cab_id = cab_id
+        self.distr_counter_obj_groups = distr_counter_obj_groups if distr_counter_obj_groups is not None else ["apple", "avocado"]
+        self.distr_cab_obj_groups = distr_cab_obj_groups if distr_cab_obj_groups is not None else ["cup"]
         super().__init__(obj_groups=obj_groups, *args, **kwargs)
 
     def _setup_kitchen_references(self):
@@ -76,6 +90,9 @@ class PnPCounterToCab(PnP):
         and the back area of the cabinet.
 
         """
+        print(f"[PnPCounterToCab] Main object groups: {self.obj_groups}")
+        print(f"[PnPCounterToCab] Counter distractor object groups: {self.distr_counter_obj_groups}")
+        print(f"[PnPCounterToCab] Cabinet distractor object groups: {self.distr_cab_obj_groups}")
         cfgs = []
         cfgs.append(
             dict(
@@ -99,7 +116,7 @@ class PnPCounterToCab(PnP):
         cfgs.append(
             dict(
                 name="distr_counter",
-                obj_groups=["apple", "cup"],
+                obj_groups=self.distr_counter_obj_groups,
                 placement=dict(
                     fixture=self.counter,
                     sample_region_kwargs=dict(
@@ -114,7 +131,7 @@ class PnPCounterToCab(PnP):
         cfgs.append(
             dict(
                 name="distr_cab",
-                obj_groups=["avocado"],
+                obj_groups=self.distr_cab_obj_groups,
                 placement=dict(
                     fixture=self.cab,
                     size=(1.0, 0.20),
@@ -147,12 +164,26 @@ class PnPCabToCounter(PnP):
         cab_id (str): The cabinet fixture id to pick the object from.
 
         obj_groups (str): Object groups to sample the target object from.
+        
+        distr_counter_obj_groups (list): Object groups for the counter distractor.
+            Defaults to ["avocado", "apple"].
+            
+        distr_cab_obj_groups (list): Object groups for the cabinet distractor.
+            Defaults to ["apple"].
     """
 
     def __init__(
-        self, cab_id=FixtureType.CABINET_TOP, obj_groups="all", *args, **kwargs
+        self, 
+        cab_id=FixtureType.CABINET_TOP, 
+        obj_groups="all", 
+        distr_counter_obj_groups=None,
+        distr_cab_obj_groups=None,
+        *args, 
+        **kwargs
     ):
         self.cab_id = cab_id
+        self.distr_counter_obj_groups = distr_counter_obj_groups if distr_counter_obj_groups is not None else ["apple", "cup"]
+        self.distr_cab_obj_groups = distr_cab_obj_groups if distr_cab_obj_groups is not None else ["avocado"]
         super().__init__(obj_groups=obj_groups, *args, **kwargs)
 
     def _setup_kitchen_references(self):
@@ -196,6 +227,9 @@ class PnPCabToCounter(PnP):
         Puts the target object in the front area of the cabinet. Puts a distractor object on the counter
         and the back area of the cabinet.
         """
+        print(f"[PnPCabToCounter] Main object groups: {self.obj_groups}")
+        print(f"[PnPCabToCounter] Counter distractor object groups: {self.distr_counter_obj_groups}")
+        print(f"[PnPCabToCounter] Cabinet distractor object groups: {self.distr_cab_obj_groups}")
         cfgs = []
         cfgs.append(
             dict(
@@ -211,11 +245,11 @@ class PnPCabToCounter(PnP):
             )
         )
 
-        # distractors
+        # distractors 
         cfgs.append(
             dict(
                 name="distr_counter",
-                obj_groups=["apple", "cup"],
+                obj_groups=self.distr_counter_obj_groups,
                 placement=dict(
                     fixture=self.counter,
                     sample_region_kwargs=dict(
@@ -230,7 +264,7 @@ class PnPCabToCounter(PnP):
         cfgs.append(
             dict(
                 name="distr_cab",
-                obj_groups=["avocado"],
+                obj_groups=self.distr_cab_obj_groups,
                 placement=dict(
                     fixture=self.cab,
                     size=(1.0, 0.20),
@@ -906,3 +940,4 @@ class PnPStoveToCounter(PnP):
         gripper_obj_far = OU.gripper_obj_far(self)
 
         return obj_in_container and gripper_obj_far
+

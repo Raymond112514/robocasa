@@ -1,0 +1,479 @@
+ROBOMIMIC WARNING(
+    No private macro file found!
+    It is recommended to use a private macro file
+    To setup, run: python /global/home/users/r112358/robocasa/robomimic/robomimic/scripts/setup_macros.py
+)
+
+============= Initialized Observation Utils with Obs Spec =============
+
+using obs modality: low_dim with keys: ['robot0_base_to_eef_pos', 'robot0_base_to_eef_quat', 'robot0_gripper_qpos', 'robot0_base_pos', 'robot0_base_quat']
+using obs modality: rgb with keys: ['robot0_eye_in_hand_image', 'robot0_agentview_left_image', 'robot0_agentview_right_image']
+using obs modality: depth with keys: []
+using obs modality: scan with keys: []
+
+============= Initialized Observation Utils with Obs Spec =============
+
+using obs modality: low_dim with keys: ['robot0_base_to_eef_pos', 'robot0_base_to_eef_quat', 'robot0_gripper_qpos', 'robot0_base_pos', 'robot0_base_quat']
+using obs modality: rgb with keys: ['robot0_eye_in_hand_image', 'robot0_agentview_left_image', 'robot0_agentview_right_image']
+using obs modality: depth with keys: []
+using obs modality: scan with keys: []
+Created GPT_Backbone model with number of parameters: 18906112
+getting language embeddings...
+SequenceDataset: normalizing actions...
+  0%|          | 0/2999 [00:00<?, ?it/s]  0%|          | 6/2999 [00:00<00:53, 55.72it/s]  0%|          | 13/2999 [00:00<00:47, 62.67it/s]  1%|          | 20/2999 [00:00<00:59, 49.97it/s]  1%|          | 26/2999 [00:00<01:02, 47.82it/s]  1%|          | 33/2999 [00:00<00:55, 53.07it/s]  1%|▏         | 39/2999 [00:00<00:58, 50.59it/s]  2%|▏         | 47/2999 [00:00<00:52, 56.00it/s]  2%|▏         | 55/2999 [00:00<00:50, 58.58it/s]  2%|▏         | 61/2999 [00:01<00:51, 57.08it/s]  2%|▏         | 67/2999 [00:01<00:53, 54.47it/s]  2%|▏         | 73/2999 [00:01<00:55, 52.87it/s]  3%|▎         | 80/2999 [00:01<00:51, 56.72it/s]  3%|▎         | 86/2999 [00:01<00:54, 53.12it/s]  3%|▎         | 92/2999 [00:01<00:53, 54.24it/s]  3%|▎         | 98/2999 [00:01<01:13, 39.53it/s]  3%|▎         | 104/2999 [00:02<01:06, 43.70it/s]  4%|▍         | 113/2999 [00:02<00:55, 52.29it/s]  4%|▍         | 119/2999 [00:02<00:54, 52.92it/s]  4%|▍         | 125/2999 [00:02<00:54, 52.78it/s]  4%|▍         | 131/2999 [00:02<00:53, 53.13it/s]  5%|▍         | 137/2999 [00:02<00:55, 51.63it/s]  5%|▍         | 144/2999 [00:02<00:54, 51.96it/s]  5%|▌         | 150/2999 [00:02<00:54, 52.48it/s]  5%|▌         | 157/2999 [00:02<00:52, 53.66it/s]  5%|▌         | 163/2999 [00:03<00:51, 55.21it/s]  6%|▌         | 169/2999 [00:03<01:03, 44.27it/s]  6%|▌         | 174/2999 [00:03<01:04, 43.90it/s]  6%|▌         | 181/2999 [00:03<00:59, 47.71it/s]  6%|▋         | 188/2999 [00:03<00:53, 52.13it/s]  6%|▋         | 194/2999 [00:03<00:55, 50.53it/s]  7%|▋         | 203/2999 [00:03<00:49, 56.79it/s]  7%|▋         | 209/2999 [00:04<01:34, 29.39it/s]  7%|▋         | 215/2999 [00:04<01:23, 33.17it/s]  7%|▋         | 220/2999 [00:04<01:18, 35.56it/s]  8%|▊         | 225/2999 [00:04<01:28, 31.18it/s]  8%|▊         | 229/2999 [00:04<01:31, 30.40it/s]  8%|▊         | 235/2999 [00:05<01:18, 35.34it/s]  8%|▊         | 242/2999 [00:05<01:08, 40.53it/s]  8%|▊         | 248/2999 [00:05<01:03, 43.56it/s]  8%|▊         | 253/2999 [00:05<01:14, 36.89it/s]  9%|▊         | 258/2999 [00:05<01:11, 38.58it/s]  9%|▉         | 263/2999 [00:05<01:11, 38.36it/s]  9%|▉         | 268/2999 [00:05<01:10, 38.87it/s]  9%|▉         | 274/2999 [00:05<01:03, 42.99it/s]  9%|▉         | 280/2999 [00:06<00:58, 46.73it/s] 10%|▉         | 289/2999 [00:06<00:52, 51.16it/s] 10%|▉         | 295/2999 [00:06<01:02, 43.21it/s] 10%|█         | 300/2999 [00:06<01:03, 42.53it/s] 10%|█         | 305/2999 [00:06<01:11, 37.50it/s] 10%|█         | 311/2999 [00:06<01:04, 41.55it/s] 11%|█         | 318/2999 [00:06<00:57, 46.63it/s] 11%|█         | 323/2999 [00:07<00:58, 45.46it/s] 11%|█         | 328/2999 [00:07<01:12, 36.94it/s] 11%|█         | 333/2999 [00:07<01:09, 38.14it/s] 11%|█▏        | 339/2999 [00:07<01:02, 42.64it/s] 12%|█▏        | 345/2999 [00:07<00:56, 46.83it/s] 12%|█▏        | 351/2999 [00:07<00:53, 49.39it/s] 12%|█▏        | 357/2999 [00:07<00:54, 48.77it/s] 12%|█▏        | 363/2999 [00:07<00:54, 48.00it/s] 12%|█▏        | 368/2999 [00:08<00:58, 45.31it/s] 12%|█▏        | 373/2999 [00:08<00:59, 44.33it/s] 13%|█▎        | 380/2999 [00:08<00:52, 50.03it/s] 13%|█▎        | 386/2999 [00:08<00:51, 51.10it/s] 13%|█▎        | 392/2999 [00:08<00:55, 46.75it/s] 13%|█▎        | 397/2999 [00:08<00:56, 46.08it/s] 13%|█▎        | 403/2999 [00:08<00:56, 46.00it/s] 14%|█▎        | 408/2999 [00:08<00:57, 45.23it/s] 14%|█▍        | 413/2999 [00:09<00:56, 45.42it/s] 14%|█▍        | 420/2999 [00:09<00:50, 51.28it/s] 14%|█▍        | 426/2999 [00:09<00:49, 51.92it/s] 15%|█▍        | 436/2999 [00:09<00:42, 60.50it/s] 15%|█▍        | 443/2999 [00:09<00:53, 47.91it/s] 15%|█▍        | 449/2999 [00:09<00:53, 47.41it/s] 15%|█▌        | 455/2999 [00:09<00:51, 49.70it/s] 15%|█▌        | 462/2999 [00:09<00:47, 52.94it/s] 16%|█▌        | 468/2999 [00:10<00:47, 53.26it/s] 16%|█▌        | 477/2999 [00:10<00:42, 59.36it/s] 16%|█▌        | 484/2999 [00:10<00:55, 45.46it/s] 16%|█▋        | 490/2999 [00:10<00:52, 47.70it/s] 17%|█▋        | 496/2999 [00:10<00:54, 45.60it/s] 17%|█▋        | 503/2999 [00:10<00:52, 47.14it/s] 17%|█▋        | 510/2999 [00:10<00:50, 48.83it/s] 17%|█▋        | 516/2999 [00:11<00:48, 51.43it/s] 17%|█▋        | 522/2999 [00:11<00:49, 49.58it/s] 18%|█▊        | 528/2999 [00:11<00:50, 49.18it/s] 18%|█▊        | 534/2999 [00:11<01:01, 39.97it/s] 18%|█▊        | 539/2999 [00:11<00:59, 41.20it/s] 18%|█▊        | 546/2999 [00:11<00:52, 46.50it/s] 18%|█▊        | 554/2999 [00:11<00:45, 53.44it/s] 19%|█▊        | 560/2999 [00:12<01:03, 38.57it/s] 19%|█▉        | 566/2999 [00:12<00:58, 41.38it/s] 19%|█▉        | 572/2999 [00:12<00:54, 44.49it/s] 19%|█▉        | 577/2999 [00:12<00:55, 43.92it/s] 20%|█▉        | 585/2999 [00:12<00:51, 47.14it/s] 20%|█▉        | 590/2999 [00:12<00:54, 44.58it/s] 20%|█▉        | 595/2999 [00:12<00:53, 44.72it/s] 20%|██        | 601/2999 [00:13<00:55, 42.97it/s] 20%|██        | 606/2999 [00:13<00:58, 40.66it/s] 20%|██        | 613/2999 [00:13<00:50, 47.53it/s] 21%|██        | 618/2999 [00:13<00:51, 46.59it/s] 21%|██        | 625/2999 [00:13<00:46, 51.48it/s] 21%|██        | 631/2999 [00:13<00:47, 50.05it/s] 21%|██        | 637/2999 [00:13<00:45, 51.60it/s] 21%|██▏       | 643/2999 [00:13<00:44, 52.63it/s] 22%|██▏       | 650/2999 [00:13<00:43, 54.43it/s] 22%|██▏       | 656/2999 [00:14<00:46, 50.02it/s] 22%|██▏       | 662/2999 [00:14<00:48, 48.00it/s] 22%|██▏       | 667/2999 [00:14<00:53, 43.26it/s] 22%|██▏       | 672/2999 [00:14<00:55, 42.29it/s] 23%|██▎       | 677/2999 [00:14<00:54, 42.28it/s] 23%|██▎       | 682/2999 [00:14<01:01, 37.58it/s] 23%|██▎       | 687/2999 [00:14<00:59, 38.77it/s] 23%|██▎       | 691/2999 [00:15<00:59, 38.82it/s] 23%|██▎       | 695/2999 [00:15<01:02, 37.15it/s] 23%|██▎       | 701/2999 [00:15<00:53, 42.87it/s] 24%|██▎       | 706/2999 [00:15<00:55, 41.28it/s] 24%|██▎       | 711/2999 [00:15<00:53, 42.68it/s] 24%|██▍       | 716/2999 [00:15<00:56, 40.48it/s] 24%|██▍       | 721/2999 [00:15<00:57, 39.82it/s] 24%|██▍       | 726/2999 [00:15<00:56, 40.09it/s] 24%|██▍       | 731/2999 [00:16<00:54, 41.37it/s] 25%|██▍       | 736/2999 [00:16<00:54, 41.58it/s] 25%|██▍       | 742/2999 [00:16<00:49, 45.70it/s] 25%|██▍       | 749/2999 [00:16<00:45, 49.31it/s] 25%|██▌       | 755/2999 [00:16<00:46, 48.05it/s] 25%|██▌       | 760/2999 [00:16<00:56, 39.70it/s] 26%|██▌       | 766/2999 [00:16<00:51, 43.65it/s] 26%|██▌       | 771/2999 [00:16<00:53, 41.38it/s] 26%|██▌       | 776/2999 [00:17<00:55, 40.38it/s] 26%|██▌       | 783/2999 [00:17<00:51, 43.37it/s] 26%|██▋       | 788/2999 [00:17<00:53, 41.16it/s] 26%|██▋       | 793/2999 [00:17<00:56, 38.73it/s] 27%|██▋       | 798/2999 [00:17<00:53, 41.29it/s] 27%|██▋       | 804/2999 [00:17<00:51, 43.01it/s] 27%|██▋       | 810/2999 [00:17<00:47, 45.64it/s] 27%|██▋       | 815/2999 [00:17<00:52, 41.58it/s] 27%|██▋       | 821/2999 [00:18<00:53, 40.83it/s] 28%|██▊       | 826/2999 [00:18<01:58, 18.31it/s] 28%|██▊       | 832/2999 [00:18<01:34, 23.04it/s] 28%|██▊       | 836/2999 [00:19<01:25, 25.33it/s] 28%|██▊       | 840/2999 [00:19<01:42, 21.05it/s] 28%|██▊       | 845/2999 [00:19<01:24, 25.45it/s] 28%|██▊       | 849/2999 [00:19<02:11, 16.36it/s] 28%|██▊       | 853/2999 [00:20<02:09, 16.62it/s] 29%|██▊       | 856/2999 [00:20<02:04, 17.17it/s] 29%|██▊       | 861/2999 [00:20<01:39, 21.59it/s] 29%|██▉       | 867/2999 [00:20<01:20, 26.52it/s] 29%|██▉       | 874/2999 [00:20<01:02, 33.83it/s] 29%|██▉       | 880/2999 [00:20<00:54, 39.18it/s] 30%|██▉       | 885/2999 [00:20<00:52, 40.12it/s] 30%|██▉       | 890/2999 [00:21<00:59, 35.67it/s] 30%|██▉       | 895/2999 [00:21<00:55, 37.99it/s] 30%|███       | 900/2999 [00:21<00:51, 40.66it/s] 30%|███       | 905/2999 [00:21<00:51, 40.93it/s] 30%|███       | 910/2999 [00:21<00:52, 39.85it/s] 31%|███       | 915/2999 [00:21<00:56, 37.02it/s] 31%|███       | 920/2999 [00:21<00:54, 38.37it/s] 31%|███       | 927/2999 [00:21<00:46, 44.25it/s] 31%|███       | 932/2999 [00:22<00:47, 43.52it/s] 31%|███       | 937/2999 [00:22<00:55, 36.97it/s] 31%|███▏      | 944/2999 [00:22<00:46, 43.91it/s] 32%|███▏      | 949/2999 [00:22<00:45, 44.90it/s] 32%|███▏      | 955/2999 [00:22<00:43, 46.47it/s] 32%|███▏      | 961/2999 [00:22<00:46, 44.09it/s] 32%|███▏      | 967/2999 [00:22<00:42, 47.78it/s] 32%|███▏      | 973/2999 [00:22<00:43, 46.17it/s] 33%|███▎      | 978/2999 [00:23<00:45, 44.38it/s] 33%|███▎      | 986/2999 [00:23<00:38, 51.89it/s] 33%|███▎      | 992/2999 [00:23<00:42, 47.25it/s] 33%|███▎      | 998/2999 [00:23<00:43, 46.05it/s] 33%|███▎      | 1003/2999 [00:23<00:44, 44.68it/s] 34%|███▎      | 1008/2999 [00:23<00:46, 42.71it/s] 34%|███▍      | 1015/2999 [00:23<00:41, 48.30it/s] 34%|███▍      | 1021/2999 [00:23<00:39, 49.45it/s] 34%|███▍      | 1027/2999 [00:24<00:42, 46.74it/s] 34%|███▍      | 1032/2999 [00:24<00:41, 47.40it/s] 35%|███▍      | 1039/2999 [00:24<00:38, 51.31it/s] 35%|███▍      | 1047/2999 [00:24<00:35, 55.12it/s] 35%|███▌      | 1053/2999 [00:24<00:38, 50.00it/s] 35%|███▌      | 1061/2999 [00:24<00:33, 57.23it/s] 36%|███▌      | 1067/2999 [00:24<00:36, 52.58it/s] 36%|███▌      | 1075/2999 [00:24<00:33, 57.26it/s] 36%|███▌      | 1081/2999 [00:25<00:35, 54.40it/s] 36%|███▌      | 1087/2999 [00:25<00:34, 54.89it/s] 36%|███▋      | 1093/2999 [00:25<01:12, 26.22it/s] 37%|███▋      | 1098/2999 [00:26<01:26, 21.93it/s] 37%|███▋      | 1102/2999 [00:26<02:07, 14.90it/s] 37%|███▋      | 1107/2999 [00:26<01:43, 18.20it/s] 37%|███▋      | 1111/2999 [00:27<01:53, 16.59it/s] 37%|███▋      | 1114/2999 [00:27<01:52, 16.82it/s] 37%|███▋      | 1120/2999 [00:27<01:22, 22.77it/s] 38%|███▊      | 1125/2999 [00:27<01:09, 26.80it/s] 38%|███▊      | 1130/2999 [00:27<01:02, 29.70it/s] 38%|███▊      | 1135/2999 [00:27<00:55, 33.74it/s] 38%|███▊      | 1140/2999 [00:27<00:49, 37.40it/s] 38%|███▊      | 1146/2999 [00:27<00:45, 40.86it/s] 38%|███▊      | 1152/2999 [00:27<00:41, 44.51it/s] 39%|███▊      | 1157/2999 [00:28<00:45, 40.36it/s] 39%|███▉      | 1165/2999 [00:28<00:37, 49.01it/s] 39%|███▉      | 1172/2999 [00:28<00:35, 51.61it/s] 39%|███▉      | 1179/2999 [00:28<00:33, 53.69it/s] 40%|███▉      | 1186/2999 [00:28<00:33, 53.94it/s] 40%|███▉      | 1192/2999 [00:28<00:35, 51.41it/s] 40%|███▉      | 1198/2999 [00:28<00:36, 49.22it/s] 40%|████      | 1203/2999 [00:29<00:40, 44.82it/s] 40%|████      | 1210/2999 [00:29<00:36, 48.72it/s] 41%|████      | 1215/2999 [00:29<00:40, 44.01it/s] 41%|████      | 1220/2999 [00:29<00:40, 43.98it/s] 41%|████      | 1226/2999 [00:29<00:37, 46.80it/s] 41%|████      | 1232/2999 [00:29<00:35, 49.35it/s] 41%|████▏     | 1238/2999 [00:29<00:40, 43.48it/s] 41%|████▏     | 1243/2999 [00:29<00:40, 42.99it/s] 42%|████▏     | 1248/2999 [00:30<00:39, 44.03it/s] 42%|████▏     | 1253/2999 [00:30<00:40, 43.61it/s] 42%|████▏     | 1259/2999 [00:30<00:37, 46.56it/s] 42%|████▏     | 1264/2999 [00:30<00:37, 46.17it/s] 42%|████▏     | 1270/2999 [00:30<00:35, 48.80it/s] 43%|████▎     | 1276/2999 [00:30<00:34, 49.75it/s] 43%|████▎     | 1282/2999 [00:30<00:40, 42.31it/s] 43%|████▎     | 1287/2999 [00:30<00:48, 35.31it/s] 43%|████▎     | 1292/2999 [00:31<00:45, 37.23it/s] 43%|████▎     | 1297/2999 [00:31<00:42, 40.06it/s] 43%|████▎     | 1303/2999 [00:31<00:40, 42.12it/s] 44%|████▎     | 1308/2999 [00:31<00:46, 36.31it/s] 44%|████▎     | 1312/2999 [00:31<00:46, 36.22it/s] 44%|████▍     | 1316/2999 [00:31<00:49, 34.02it/s] 44%|████▍     | 1320/2999 [00:31<00:48, 34.44it/s] 44%|████▍     | 1326/2999 [00:31<00:43, 38.61it/s] 44%|████▍     | 1330/2999 [00:32<00:44, 37.64it/s] 44%|████▍     | 1334/2999 [00:32<00:44, 37.47it/s] 45%|████▍     | 1338/2999 [00:32<01:24, 19.71it/s] 45%|████▍     | 1343/2999 [00:32<01:07, 24.42it/s] 45%|████▍     | 1347/2999 [00:33<01:19, 20.73it/s] 45%|████▌     | 1351/2999 [00:33<01:45, 15.62it/s] 45%|████▌     | 1356/2999 [00:33<01:25, 19.31it/s] 45%|████▌     | 1359/2999 [00:33<01:37, 16.88it/s] 45%|████▌     | 1364/2999 [00:33<01:15, 21.78it/s] 46%|████▌     | 1368/2999 [00:34<01:13, 22.08it/s] 46%|████▌     | 1373/2999 [00:34<01:02, 25.90it/s] 46%|████▌     | 1380/2999 [00:34<00:49, 32.42it/s] 46%|████▌     | 1385/2999 [00:34<00:45, 35.69it/s] 46%|████▋     | 1390/2999 [00:34<00:43, 36.95it/s] 47%|████▋     | 1395/2999 [00:34<00:47, 33.49it/s] 47%|████▋     | 1403/2999 [00:34<00:37, 42.92it/s] 47%|████▋     | 1408/2999 [00:35<00:37, 42.46it/s] 47%|████▋     | 1413/2999 [00:35<00:36, 44.00it/s] 47%|████▋     | 1419/2999 [00:35<00:33, 46.93it/s] 47%|████▋     | 1424/2999 [00:35<00:33, 46.47it/s] 48%|████▊     | 1429/2999 [00:35<00:37, 41.55it/s] 48%|████▊     | 1435/2999 [00:35<00:35, 44.10it/s] 48%|████▊     | 1440/2999 [00:35<00:43, 35.86it/s] 48%|████▊     | 1445/2999 [00:35<00:41, 37.72it/s] 48%|████▊     | 1450/2999 [00:36<00:39, 39.39it/s] 49%|████▊     | 1456/2999 [00:36<00:42, 36.70it/s] 49%|████▊     | 1462/2999 [00:36<00:37, 41.47it/s] 49%|████▉     | 1467/2999 [00:36<00:39, 38.36it/s] 49%|████▉     | 1474/2999 [00:36<00:34, 44.15it/s] 49%|████▉     | 1479/2999 [00:36<00:36, 41.95it/s] 50%|████▉     | 1485/2999 [00:36<00:35, 42.82it/s] 50%|████▉     | 1491/2999 [00:37<00:32, 45.94it/s] 50%|████▉     | 1496/2999 [00:37<00:38, 38.65it/s] 50%|█████     | 1501/2999 [00:37<00:38, 39.11it/s] 50%|█████     | 1507/2999 [00:37<00:36, 41.13it/s] 50%|█████     | 1512/2999 [00:37<00:37, 39.45it/s] 51%|█████     | 1518/2999 [00:37<00:33, 44.22it/s] 51%|█████     | 1523/2999 [00:37<00:34, 42.32it/s] 51%|█████     | 1528/2999 [00:37<00:35, 41.37it/s] 51%|█████     | 1534/2999 [00:38<00:32, 44.56it/s] 51%|█████▏    | 1540/2999 [00:38<00:30, 47.74it/s] 52%|█████▏    | 1545/2999 [00:38<00:37, 38.82it/s] 52%|█████▏    | 1551/2999 [00:38<00:34, 42.49it/s] 52%|█████▏    | 1556/2999 [00:38<00:33, 42.98it/s] 52%|█████▏    | 1564/2999 [00:38<00:28, 51.18it/s] 52%|█████▏    | 1570/2999 [00:38<00:32, 44.34it/s] 53%|█████▎    | 1575/2999 [00:38<00:32, 43.82it/s] 53%|█████▎    | 1580/2999 [00:39<00:35, 39.81it/s] 53%|█████▎    | 1587/2999 [00:39<00:30, 46.32it/s] 53%|█████▎    | 1592/2999 [00:39<00:39, 35.86it/s] 53%|█████▎    | 1597/2999 [00:39<00:39, 35.58it/s] 53%|█████▎    | 1601/2999 [00:39<00:39, 35.50it/s] 54%|█████▎    | 1607/2999 [00:39<00:34, 40.07it/s] 54%|█████▍    | 1612/2999 [00:39<00:33, 41.31it/s] 54%|█████▍    | 1617/2999 [00:40<00:37, 36.92it/s] 54%|█████▍    | 1621/2999 [00:40<00:37, 36.39it/s] 54%|█████▍    | 1627/2999 [00:40<00:34, 39.65it/s] 54%|█████▍    | 1632/2999 [00:40<00:32, 41.58it/s] 55%|█████▍    | 1637/2999 [00:40<00:31, 43.11it/s] 55%|█████▍    | 1643/2999 [00:40<00:29, 45.59it/s] 55%|█████▌    | 1650/2999 [00:40<00:26, 50.57it/s] 55%|█████▌    | 1656/2999 [00:41<00:32, 41.05it/s] 55%|█████▌    | 1663/2999 [00:41<00:28, 46.55it/s] 56%|█████▌    | 1669/2999 [00:41<00:30, 44.31it/s] 56%|█████▌    | 1674/2999 [00:41<00:30, 43.18it/s] 56%|█████▌    | 1679/2999 [00:41<00:32, 41.02it/s] 56%|█████▌    | 1684/2999 [00:41<00:37, 34.99it/s] 56%|█████▋    | 1689/2999 [00:41<00:35, 37.31it/s] 56%|█████▋    | 1693/2999 [00:41<00:36, 35.66it/s] 57%|█████▋    | 1698/2999 [00:42<00:33, 38.64it/s] 57%|█████▋    | 1704/2999 [00:42<00:30, 41.82it/s] 57%|█████▋    | 1709/2999 [00:42<00:32, 39.36it/s] 57%|█████▋    | 1715/2999 [00:42<00:30, 41.54it/s] 57%|█████▋    | 1721/2999 [00:42<00:27, 45.65it/s] 58%|█████▊    | 1727/2999 [00:42<00:32, 38.63it/s] 58%|█████▊    | 1734/2999 [00:42<00:28, 44.49it/s] 58%|█████▊    | 1740/2999 [00:43<00:27, 45.94it/s] 58%|█████▊    | 1745/2999 [00:43<00:27, 45.43it/s] 58%|█████▊    | 1750/2999 [00:43<00:29, 42.74it/s] 59%|█████▊    | 1757/2999 [00:43<00:26, 46.96it/s] 59%|█████▉    | 1762/2999 [00:43<00:27, 45.69it/s] 59%|█████▉    | 1767/2999 [00:43<00:27, 44.35it/s] 59%|█████▉    | 1772/2999 [00:43<00:28, 42.49it/s] 59%|█████▉    | 1777/2999 [00:43<00:27, 43.71it/s] 59%|█████▉    | 1782/2999 [00:43<00:27, 44.21it/s] 60%|█████▉    | 1787/2999 [00:44<00:30, 39.65it/s] 60%|█████▉    | 1794/2999 [00:44<00:25, 47.17it/s] 60%|██████    | 1800/2999 [00:44<00:24, 48.72it/s] 60%|██████    | 1806/2999 [00:44<00:25, 47.17it/s] 60%|██████    | 1811/2999 [00:44<00:29, 40.18it/s] 61%|██████    | 1816/2999 [00:44<00:36, 32.76it/s] 61%|██████    | 1822/2999 [00:45<00:31, 37.29it/s] 61%|██████    | 1828/2999 [00:45<00:28, 41.12it/s] 61%|██████    | 1833/2999 [00:45<00:27, 42.60it/s] 61%|██████▏   | 1838/2999 [00:45<00:28, 40.52it/s] 61%|██████▏   | 1843/2999 [00:45<00:33, 34.44it/s] 62%|██████▏   | 1848/2999 [00:45<00:30, 37.78it/s] 62%|██████▏   | 1854/2999 [00:45<00:27, 41.87it/s] 62%|██████▏   | 1860/2999 [00:45<00:26, 43.78it/s] 62%|██████▏   | 1867/2999 [00:46<00:22, 49.98it/s] 62%|██████▏   | 1873/2999 [00:46<00:26, 42.21it/s] 63%|██████▎   | 1878/2999 [00:46<00:32, 34.32it/s] 63%|██████▎   | 1884/2999 [00:46<00:29, 38.24it/s] 63%|██████▎   | 1889/2999 [00:46<00:27, 40.13it/s] 63%|██████▎   | 1895/2999 [00:46<00:25, 44.09it/s] 63%|██████▎   | 1900/2999 [00:46<00:27, 39.63it/s] 64%|██████▎   | 1906/2999 [00:47<00:25, 43.37it/s] 64%|██████▎   | 1911/2999 [00:47<00:27, 40.01it/s] 64%|██████▍   | 1917/2999 [00:47<00:25, 43.09it/s] 64%|██████▍   | 1922/2999 [00:47<00:27, 38.55it/s] 64%|██████▍   | 1929/2999 [00:47<00:23, 45.70it/s] 65%|██████▍   | 1935/2999 [00:47<00:22, 48.03it/s] 65%|██████▍   | 1941/2999 [00:47<00:30, 34.48it/s] 65%|██████▍   | 1947/2999 [00:48<00:29, 36.27it/s] 65%|██████▌   | 1953/2999 [00:48<00:26, 38.91it/s] 65%|██████▌   | 1959/2999 [00:48<00:24, 41.84it/s] 66%|██████▌   | 1965/2999 [00:48<00:23, 44.64it/s] 66%|██████▌   | 1972/2999 [00:48<00:20, 49.07it/s] 66%|██████▌   | 1978/2999 [00:48<00:27, 37.58it/s] 66%|██████▌   | 1983/2999 [00:48<00:25, 40.11it/s] 66%|██████▋   | 1988/2999 [00:49<00:25, 40.18it/s] 66%|██████▋   | 1993/2999 [00:49<00:28, 35.15it/s] 67%|██████▋   | 1997/2999 [00:49<00:28, 34.56it/s] 67%|██████▋   | 2001/2999 [00:49<00:28, 34.82it/s] 67%|██████▋   | 2006/2999 [00:49<00:28, 34.99it/s] 67%|██████▋   | 2010/2999 [00:49<00:28, 34.70it/s] 67%|██████▋   | 2015/2999 [00:49<00:25, 38.38it/s] 67%|██████▋   | 2021/2999 [00:49<00:22, 42.78it/s] 68%|██████▊   | 2026/2999 [00:50<00:25, 38.76it/s] 68%|██████▊   | 2031/2999 [00:50<00:24, 39.78it/s] 68%|██████▊   | 2037/2999 [00:50<00:21, 44.37it/s] 68%|██████▊   | 2042/2999 [00:50<00:22, 43.22it/s] 68%|██████▊   | 2049/2999 [00:50<00:18, 50.04it/s] 69%|██████▊   | 2056/2999 [00:50<00:18, 51.80it/s] 69%|██████▉   | 2062/2999 [00:50<00:17, 52.98it/s] 69%|██████▉   | 2068/2999 [00:50<00:19, 48.52it/s] 69%|██████▉   | 2073/2999 [00:51<00:22, 41.98it/s] 69%|██████▉   | 2079/2999 [00:51<00:20, 45.18it/s] 69%|██████▉   | 2084/2999 [00:51<00:22, 40.64it/s] 70%|██████▉   | 2089/2999 [00:51<00:22, 40.86it/s] 70%|██████▉   | 2095/2999 [00:51<00:20, 44.34it/s] 70%|███████   | 2100/2999 [00:51<00:21, 41.24it/s] 70%|███████   | 2105/2999 [00:51<00:20, 43.28it/s] 70%|███████   | 2114/2999 [00:51<00:16, 53.15it/s] 71%|███████   | 2120/2999 [00:52<00:17, 49.41it/s] 71%|███████   | 2126/2999 [00:52<00:18, 47.35it/s] 71%|███████   | 2131/2999 [00:52<00:18, 47.67it/s] 71%|███████▏  | 2137/2999 [00:52<00:17, 48.90it/s] 71%|███████▏  | 2142/2999 [00:52<00:20, 42.15it/s] 72%|███████▏  | 2150/2999 [00:52<00:16, 50.29it/s] 72%|███████▏  | 2156/2999 [00:52<00:16, 50.81it/s] 72%|███████▏  | 2163/2999 [00:52<00:15, 53.73it/s] 72%|███████▏  | 2169/2999 [00:53<00:16, 48.92it/s] 73%|███████▎  | 2176/2999 [00:53<00:15, 51.88it/s] 73%|███████▎  | 2182/2999 [00:53<00:15, 53.71it/s] 73%|███████▎  | 2188/2999 [00:53<00:15, 51.85it/s] 73%|███████▎  | 2198/2999 [00:53<00:12, 63.87it/s] 74%|███████▎  | 2205/2999 [00:53<00:13, 59.68it/s] 74%|███████▍  | 2213/2999 [00:53<00:12, 62.60it/s] 74%|███████▍  | 2220/2999 [00:53<00:13, 55.84it/s] 74%|███████▍  | 2226/2999 [00:54<00:14, 51.75it/s] 74%|███████▍  | 2232/2999 [00:54<00:15, 50.49it/s] 75%|███████▍  | 2238/2999 [00:54<00:17, 44.49it/s] 75%|███████▍  | 2244/2999 [00:54<00:15, 47.32it/s] 75%|███████▌  | 2251/2999 [00:54<00:14, 49.98it/s] 75%|███████▌  | 2257/2999 [00:54<00:17, 41.75it/s] 75%|███████▌  | 2262/2999 [00:54<00:17, 41.15it/s] 76%|███████▌  | 2270/2999 [00:55<00:15, 48.39it/s] 76%|███████▌  | 2276/2999 [00:55<00:17, 40.94it/s] 76%|███████▌  | 2283/2999 [00:55<00:15, 46.49it/s] 76%|███████▋  | 2289/2999 [00:55<00:15, 46.76it/s] 76%|███████▋  | 2294/2999 [00:55<00:15, 44.76it/s] 77%|███████▋  | 2299/2999 [00:55<00:15, 43.90it/s] 77%|███████▋  | 2305/2999 [00:55<00:15, 45.60it/s] 77%|███████▋  | 2310/2999 [00:56<00:16, 42.04it/s] 77%|███████▋  | 2317/2999 [00:56<00:14, 47.91it/s] 77%|███████▋  | 2322/2999 [00:56<00:14, 47.05it/s] 78%|███████▊  | 2327/2999 [00:56<00:15, 44.37it/s] 78%|███████▊  | 2332/2999 [00:56<00:17, 38.71it/s] 78%|███████▊  | 2341/2999 [00:56<00:14, 44.03it/s] 78%|███████▊  | 2346/2999 [00:56<00:14, 45.18it/s] 78%|███████▊  | 2352/2999 [00:56<00:13, 47.61it/s] 79%|███████▊  | 2358/2999 [00:57<00:12, 50.71it/s] 79%|███████▉  | 2364/2999 [00:57<00:12, 50.71it/s] 79%|███████▉  | 2370/2999 [00:57<00:12, 50.08it/s] 79%|███████▉  | 2376/2999 [00:57<00:12, 48.09it/s] 79%|███████▉  | 2381/2999 [00:57<00:14, 42.50it/s] 80%|███████▉  | 2386/2999 [00:57<00:15, 39.21it/s] 80%|███████▉  | 2392/2999 [00:57<00:14, 42.62it/s] 80%|███████▉  | 2399/2999 [00:57<00:12, 47.33it/s] 80%|████████  | 2404/2999 [00:58<00:14, 41.90it/s] 80%|████████  | 2411/2999 [00:58<00:12, 48.16it/s] 81%|████████  | 2417/2999 [00:58<00:11, 50.12it/s] 81%|████████  | 2423/2999 [00:58<00:10, 52.67it/s] 81%|████████  | 2429/2999 [00:58<00:12, 44.79it/s] 81%|████████  | 2435/2999 [00:58<00:11, 48.18it/s] 81%|████████▏ | 2441/2999 [00:58<00:13, 40.62it/s] 82%|████████▏ | 2448/2999 [00:59<00:12, 44.13it/s] 82%|████████▏ | 2455/2999 [00:59<00:10, 49.93it/s] 82%|████████▏ | 2461/2999 [00:59<00:11, 47.15it/s] 82%|████████▏ | 2467/2999 [00:59<00:11, 44.78it/s] 82%|████████▏ | 2472/2999 [00:59<00:12, 41.03it/s] 83%|████████▎ | 2477/2999 [00:59<00:14, 36.86it/s] 83%|████████▎ | 2484/2999 [00:59<00:12, 40.04it/s] 83%|████████▎ | 2491/2999 [01:00<00:10, 46.33it/s] 83%|████████▎ | 2496/2999 [01:00<00:11, 42.83it/s] 83%|████████▎ | 2503/2999 [01:00<00:10, 48.82it/s] 84%|████████▎ | 2509/2999 [01:00<00:11, 43.47it/s] 84%|████████▍ | 2515/2999 [01:00<00:10, 44.70it/s] 84%|████████▍ | 2520/2999 [01:00<00:10, 45.37it/s] 84%|████████▍ | 2527/2999 [01:00<00:09, 51.28it/s] 84%|████████▍ | 2533/2999 [01:00<00:09, 46.62it/s] 85%|████████▍ | 2542/2999 [01:01<00:08, 53.26it/s] 85%|████████▍ | 2548/2999 [01:01<00:09, 46.98it/s] 85%|████████▌ | 2553/2999 [01:01<00:09, 45.71it/s] 85%|████████▌ | 2559/2999 [01:01<00:09, 48.65it/s] 86%|████████▌ | 2565/2999 [01:01<00:08, 48.99it/s] 86%|████████▌ | 2571/2999 [01:01<00:08, 48.66it/s] 86%|████████▌ | 2577/2999 [01:01<00:08, 48.83it/s] 86%|████████▌ | 2584/2999 [01:01<00:07, 53.77it/s] 86%|████████▋ | 2590/2999 [01:02<00:08, 45.74it/s] 87%|████████▋ | 2597/2999 [01:02<00:09, 44.20it/s] 87%|████████▋ | 2602/2999 [01:02<00:09, 40.23it/s] 87%|████████▋ | 2607/2999 [01:02<00:10, 38.79it/s] 87%|████████▋ | 2612/2999 [01:02<00:09, 41.10it/s] 87%|████████▋ | 2617/2999 [01:02<00:10, 35.11it/s] 88%|████████▊ | 2626/2999 [01:02<00:08, 45.72it/s] 88%|████████▊ | 2631/2999 [01:03<00:08, 41.00it/s] 88%|████████▊ | 2636/2999 [01:03<00:08, 42.02it/s] 88%|████████▊ | 2643/2999 [01:03<00:07, 46.63it/s] 88%|████████▊ | 2648/2999 [01:03<00:07, 46.42it/s] 88%|████████▊ | 2653/2999 [01:03<00:07, 43.96it/s] 89%|████████▊ | 2658/2999 [01:03<00:08, 42.52it/s] 89%|████████▉ | 2663/2999 [01:03<00:08, 41.60it/s] 89%|████████▉ | 2670/2999 [01:03<00:07, 46.51it/s] 89%|████████▉ | 2675/2999 [01:04<00:07, 45.98it/s] 89%|████████▉ | 2681/2999 [01:04<00:06, 48.22it/s] 90%|████████▉ | 2687/2999 [01:04<00:06, 47.51it/s] 90%|████████▉ | 2692/2999 [01:04<00:06, 45.31it/s] 90%|████████▉ | 2697/2999 [01:04<00:06, 43.84it/s] 90%|█████████ | 2705/2999 [01:04<00:05, 52.43it/s] 90%|█████████ | 2711/2999 [01:04<00:05, 52.18it/s] 91%|█████████ | 2717/2999 [01:04<00:05, 49.84it/s] 91%|█████████ | 2723/2999 [01:05<00:05, 51.59it/s] 91%|█████████ | 2729/2999 [01:05<00:05, 45.20it/s] 91%|█████████ | 2735/2999 [01:05<00:05, 45.65it/s] 91%|█████████▏| 2740/2999 [01:05<00:05, 44.63it/s] 92%|█████████▏| 2745/2999 [01:05<00:05, 42.73it/s] 92%|█████████▏| 2750/2999 [01:05<00:05, 43.83it/s] 92%|█████████▏| 2759/2999 [01:05<00:04, 54.06it/s] 92%|█████████▏| 2765/2999 [01:06<00:05, 42.15it/s] 92%|█████████▏| 2770/2999 [01:06<00:05, 42.62it/s] 93%|█████████▎| 2775/2999 [01:06<00:05, 40.89it/s] 93%|█████████▎| 2780/2999 [01:06<00:05, 41.22it/s] 93%|█████████▎| 2785/2999 [01:06<00:05, 37.98it/s] 93%|█████████▎| 2789/2999 [01:06<00:05, 37.56it/s] 93%|█████████▎| 2795/2999 [01:06<00:04, 42.88it/s] 93%|█████████▎| 2800/2999 [01:06<00:04, 40.90it/s] 94%|█████████▎| 2806/2999 [01:07<00:04, 45.39it/s] 94%|█████████▎| 2811/2999 [01:07<00:04, 41.70it/s] 94%|█████████▍| 2816/2999 [01:07<00:04, 43.22it/s] 94%|█████████▍| 2821/2999 [01:07<00:05, 34.39it/s] 94%|█████████▍| 2829/2999 [01:07<00:04, 42.11it/s] 94%|█████████▍| 2834/2999 [01:07<00:04, 33.14it/s] 95%|█████████▍| 2838/2999 [01:07<00:04, 32.28it/s] 95%|█████████▍| 2846/2999 [01:08<00:03, 39.20it/s] 95%|█████████▌| 2854/2999 [01:08<00:03, 46.72it/s] 95%|█████████▌| 2860/2999 [01:08<00:03, 44.50it/s] 96%|█████████▌| 2865/2999 [01:08<00:03, 37.26it/s] 96%|█████████▌| 2871/2999 [01:08<00:03, 41.33it/s] 96%|█████████▌| 2877/2999 [01:08<00:02, 44.45it/s] 96%|█████████▌| 2882/2999 [01:08<00:02, 43.76it/s] 96%|█████████▋| 2887/2999 [01:09<00:03, 31.68it/s] 96%|█████████▋| 2891/2999 [01:09<00:03, 32.41it/s] 97%|█████████▋| 2898/2999 [01:09<00:02, 38.82it/s] 97%|█████████▋| 2903/2999 [01:09<00:02, 38.89it/s] 97%|█████████▋| 2909/2999 [01:09<00:02, 35.82it/s] 97%|█████████▋| 2913/2999 [01:09<00:02, 34.87it/s] 97%|█████████▋| 2921/2999 [01:09<00:01, 44.83it/s] 98%|█████████▊| 2926/2999 [01:10<00:01, 43.26it/s] 98%|█████████▊| 2931/2999 [01:10<00:01, 44.06it/s] 98%|█████████▊| 2936/2999 [01:10<00:01, 41.35it/s] 98%|█████████▊| 2942/2999 [01:10<00:01, 44.26it/s] 98%|█████████▊| 2947/2999 [01:10<00:01, 36.28it/s] 98%|█████████▊| 2951/2999 [01:10<00:01, 34.28it/s] 99%|█████████▊| 2956/2999 [01:10<00:01, 36.00it/s] 99%|█████████▉| 2962/2999 [01:11<00:00, 41.67it/s] 99%|█████████▉| 2971/2999 [01:11<00:00, 46.79it/s] 99%|█████████▉| 2979/2999 [01:11<00:00, 47.64it/s] 99%|█████████▉| 2984/2999 [01:11<00:00, 46.12it/s]100%|█████████▉| 2990/2999 [01:11<00:00, 46.77it/s]100%|█████████▉| 2995/2999 [01:11<00:00, 39.40it/s]100%|██████████| 2999/2999 [01:11<00:00, 41.72it/s]
+Created GPT_Backbone model with number of parameters: 18906112
+Created GPT_Backbone model with number of parameters: 18906112
+Created GPT_Backbone model with number of parameters: 18906112
+Created GPT_Backbone model with number of parameters: 18906112
+Classifier type: default
+Using cuda:0 device
+
+============= Initialized Observation Utils with Obs Spec =============
+
+using obs modality: low_dim with keys: ['robot0_base_to_eef_pos', 'robot0_base_to_eef_quat', 'robot0_gripper_qpos', 'robot0_base_pos', 'robot0_base_quat']
+using obs modality: rgb with keys: ['robot0_eye_in_hand_image', 'robot0_agentview_left_image', 'robot0_agentview_right_image']
+using obs modality: depth with keys: []
+using obs modality: scan with keys: []
+WARNING: mimicgen environments not imported since mimicgen is not installed!
+[92mKitchenEnvMeta.__init__[0m
+[PnPCounterToCab] Main object groups: ['tomato']
+[PnPCounterToCab] Counter distractor object groups: ['ketchup']
+[PnPCounterToCab] Cabinet distractor object groups: ['eggplant']
+Created environment with name PnPCounterToCab
+Action size is 12
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.5.0
+    Installed environment version: 1.5.2
+)
+env class: <class 'gymnasium.wrappers.common.TimeLimit'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'gymnasium.wrappers.common.TimeLimit'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'gymnasium.utils.record_constructor.RecordConstructorArgs'>, <class 'object'>)
+Is instance: True
+env class: <class 'stable_baselines3.common.monitor.Monitor'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'stable_baselines3.common.monitor.Monitor'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
+Is instance: True
+
+============= Initialized Observation Utils with Obs Spec =============
+
+using obs modality: low_dim with keys: ['robot0_base_to_eef_pos', 'robot0_base_to_eef_quat', 'robot0_gripper_qpos', 'robot0_base_pos', 'robot0_base_quat']
+using obs modality: rgb with keys: ['robot0_eye_in_hand_image', 'robot0_agentview_left_image', 'robot0_agentview_right_image']
+using obs modality: depth with keys: []
+using obs modality: scan with keys: []
+[92mKitchenEnvMeta.__init__[0m
+[PnPCounterToCab] Main object groups: ['tomato']
+[PnPCounterToCab] Counter distractor object groups: ['ketchup']
+[PnPCounterToCab] Cabinet distractor object groups: ['eggplant']
+Created environment with name PnPCounterToCab
+Action size is 12
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.5.0
+    Installed environment version: 1.5.2
+)
+env class: <class 'gymnasium.wrappers.common.TimeLimit'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'gymnasium.wrappers.common.TimeLimit'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'gymnasium.utils.record_constructor.RecordConstructorArgs'>, <class 'object'>)
+Is instance: True
+env class: <class 'stable_baselines3.common.monitor.Monitor'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'stable_baselines3.common.monitor.Monitor'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
+Is instance: True
+
+============= Initialized Observation Utils with Obs Spec =============
+
+using obs modality: low_dim with keys: ['robot0_base_to_eef_pos', 'robot0_base_to_eef_quat', 'robot0_gripper_qpos', 'robot0_base_pos', 'robot0_base_quat']
+using obs modality: rgb with keys: ['robot0_eye_in_hand_image', 'robot0_agentview_left_image', 'robot0_agentview_right_image']
+using obs modality: depth with keys: []
+using obs modality: scan with keys: []
+[92mKitchenEnvMeta.__init__[0m
+[PnPCounterToCab] Main object groups: ['tomato']
+[PnPCounterToCab] Counter distractor object groups: ['ketchup']
+[PnPCounterToCab] Cabinet distractor object groups: ['eggplant']
+Created environment with name PnPCounterToCab
+Action size is 12
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.5.0
+    Installed environment version: 1.5.2
+)
+env class: <class 'gymnasium.wrappers.common.TimeLimit'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'gymnasium.wrappers.common.TimeLimit'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'gymnasium.utils.record_constructor.RecordConstructorArgs'>, <class 'object'>)
+Is instance: True
+env class: <class 'stable_baselines3.common.monitor.Monitor'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'stable_baselines3.common.monitor.Monitor'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
+Is instance: True
+
+============= Initialized Observation Utils with Obs Spec =============
+
+using obs modality: low_dim with keys: ['robot0_base_to_eef_pos', 'robot0_base_to_eef_quat', 'robot0_gripper_qpos', 'robot0_base_pos', 'robot0_base_quat']
+using obs modality: rgb with keys: ['robot0_eye_in_hand_image', 'robot0_agentview_left_image', 'robot0_agentview_right_image']
+using obs modality: depth with keys: []
+using obs modality: scan with keys: []
+[92mKitchenEnvMeta.__init__[0m
+[PnPCounterToCab] Main object groups: ['tomato']
+[PnPCounterToCab] Counter distractor object groups: ['ketchup']
+[PnPCounterToCab] Cabinet distractor object groups: ['eggplant']
+Created environment with name PnPCounterToCab
+Action size is 12
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.5.0
+    Installed environment version: 1.5.2
+)
+env class: <class 'gymnasium.wrappers.common.TimeLimit'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'gymnasium.wrappers.common.TimeLimit'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'gymnasium.utils.record_constructor.RecordConstructorArgs'>, <class 'object'>)
+Is instance: True
+env class: <class 'stable_baselines3.common.monitor.Monitor'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'stable_baselines3.common.monitor.Monitor'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
+Is instance: True
+
+============= Initialized Observation Utils with Obs Spec =============
+
+using obs modality: low_dim with keys: ['robot0_base_to_eef_pos', 'robot0_base_to_eef_quat', 'robot0_gripper_qpos', 'robot0_base_pos', 'robot0_base_quat']
+using obs modality: rgb with keys: ['robot0_eye_in_hand_image', 'robot0_agentview_left_image', 'robot0_agentview_right_image']
+using obs modality: depth with keys: []
+using obs modality: scan with keys: []
+Created GPT_Backbone model with number of parameters: 18906112
+getting language embeddings...
+SequenceDataset: normalizing actions...
+  0%|          | 0/2999 [00:00<?, ?it/s] 13%|█▎        | 404/2999 [00:00<00:00, 4035.18it/s] 27%|██▋       | 808/2999 [00:00<00:00, 4033.85it/s] 40%|████      | 1212/2999 [00:00<00:00, 4005.36it/s] 54%|█████▍    | 1624/2999 [00:00<00:00, 4049.96it/s] 68%|██████▊   | 2039/2999 [00:00<00:00, 4085.68it/s] 82%|████████▏ | 2460/2999 [00:00<00:00, 4126.48it/s] 96%|█████████▌| 2884/2999 [00:00<00:00, 4163.46it/s]100%|██████████| 2999/2999 [00:00<00:00, 4106.23it/s]
+Created GPT_Backbone model with number of parameters: 18906112
+Created GPT_Backbone model with number of parameters: 18906112
+Created GPT_Backbone model with number of parameters: 18906112
+Created GPT_Backbone model with number of parameters: 18906112
+DEBUG: Episode 0 env 0: obs shape=(501, 220), action shape=(500, 12), pixel_points=500
+DEBUG: Episode 0 env 1: obs shape=(501, 220), action shape=(500, 12), pixel_points=500
+DEBUG: Episode 0 env 2: obs shape=(501, 220), action shape=(500, 12), pixel_points=500
+DEBUG: Episode 0 env 3: obs shape=(501, 220), action shape=(500, 12), pixel_points=500
+DEBUG: Episode 1 env 0: obs shape=(501, 220), action shape=(500, 12), pixel_points=500
+DEBUG: Episode 1 env 1: obs shape=(501, 220), action shape=(500, 12), pixel_points=500
+DEBUG: Episode 1 env 2: obs shape=(501, 220), action shape=(500, 12), pixel_points=500
+DEBUG: Episode 1 env 3: obs shape=(501, 220), action shape=(500, 12), pixel_points=500
+DEBUG: Processing 8 trajectories for visualization
+DEBUG: Using device: cuda:0
+DEBUG: Trajectory 0 step 0: encoded_obs shape=(220,), act shape=(12,), obs_tensor shape=torch.Size([1, 220]), act_tensor shape=torch.Size([1, 12])
+DEBUG: Trajectory 0: Computed 500 rewards, range: [-0.0536, -0.0086]
+DEBUG: Saved trajectory 0 to /global/scratch/users/r112358/visualizations/run_name/eval_plots/eval_traj_0_0.png
+DEBUG: Trajectory 1 step 0: encoded_obs shape=(220,), act shape=(12,), obs_tensor shape=torch.Size([1, 220]), act_tensor shape=torch.Size([1, 12])
+DEBUG: Trajectory 1: Computed 500 rewards, range: [-0.0526, -0.0063]
+DEBUG: Saved trajectory 1 to /global/scratch/users/r112358/visualizations/run_name/eval_plots/eval_traj_0_1.png
+DEBUG: Trajectory 2 step 0: encoded_obs shape=(220,), act shape=(12,), obs_tensor shape=torch.Size([1, 220]), act_tensor shape=torch.Size([1, 12])
+DEBUG: Trajectory 2: Computed 500 rewards, range: [-0.0558, -0.0098]
+DEBUG: Saved trajectory 2 to /global/scratch/users/r112358/visualizations/run_name/eval_plots/eval_traj_0_2.png
+DEBUG: Trajectory 3 step 0: encoded_obs shape=(220,), act shape=(12,), obs_tensor shape=torch.Size([1, 220]), act_tensor shape=torch.Size([1, 12])
+DEBUG: Trajectory 3: Computed 500 rewards, range: [-0.0513, -0.0092]
+DEBUG: Saved trajectory 3 to /global/scratch/users/r112358/visualizations/run_name/eval_plots/eval_traj_0_3.png
+DEBUG: Trajectory 4 step 0: encoded_obs shape=(220,), act shape=(12,), obs_tensor shape=torch.Size([1, 220]), act_tensor shape=torch.Size([1, 12])
+DEBUG: Trajectory 4: Computed 500 rewards, range: [-0.0597, -0.0130]
+DEBUG: Saved trajectory 4 to /global/scratch/users/r112358/visualizations/run_name/eval_plots/eval_traj_0_4.png
+DEBUG: Trajectory 5 step 0: encoded_obs shape=(220,), act shape=(12,), obs_tensor shape=torch.Size([1, 220]), act_tensor shape=torch.Size([1, 12])
+DEBUG: Trajectory 5: Computed 500 rewards, range: [-0.0520, -0.0157]
+DEBUG: Saved trajectory 5 to /global/scratch/users/r112358/visualizations/run_name/eval_plots/eval_traj_0_5.png
+DEBUG: Trajectory 6 step 0: encoded_obs shape=(220,), act shape=(12,), obs_tensor shape=torch.Size([1, 220]), act_tensor shape=torch.Size([1, 12])
+DEBUG: Trajectory 6: Computed 500 rewards, range: [-0.0543, -0.0116]
+DEBUG: Saved trajectory 6 to /global/scratch/users/r112358/visualizations/run_name/eval_plots/eval_traj_0_6.png
+DEBUG: Trajectory 7 step 0: encoded_obs shape=(220,), act shape=(12,), obs_tensor shape=torch.Size([1, 220]), act_tensor shape=torch.Size([1, 12])
+DEBUG: Trajectory 7: Computed 500 rewards, range: [-0.0622, -0.0124]
+DEBUG: Saved trajectory 7 to /global/scratch/users/r112358/visualizations/run_name/eval_plots/eval_traj_0_7.png
+DEBUG: Saved 8 trajectory visualizations
+Evaluated model
+Success flag: [ True  True  True  True]
+Success flag: [False False False  True]
+Success flag: [ True  True  True  True]
+Success flag: [ True False False False]
+Success flag: [ True  True  True  True]
+Pretraining classifier...
+Classifier pretrain step 0, Loss: 0.6935708522796631
+Classifier pretrain step 100, Loss: 0.546963095664978
+Classifier pretrain step 200, Loss: 0.40287908911705017
+Classifier pretrain step 300, Loss: 0.21458284556865692
+Classifier pretrain step 400, Loss: 0.18637877702713013
+Logging to /global/scratch/users/r112358/logs/sac_robocasa/SAC_18
+Episode completed: length=262, reward=-261.000 (total episodes: 1)
+Episode completed: length=284, reward=-283.000 (total episodes: 2)
+Episode completed: length=300, reward=-299.000 (total episodes: 3)
+Episode completed: length=500, reward=-500.000 (total episodes: 4)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 336      |
+|    ep_rew_mean     | -336     |
+|    success_rate    | 0.75     |
+| time/              |          |
+|    episodes        | 4        |
+|    fps             | 12       |
+|    time_elapsed    | 165      |
+|    total_timesteps | 2000     |
+| train/             |          |
+|    actor_loss      | -76.6    |
+|    critic_loss     | 0.646    |
+|    ent_coef        | 0.231    |
+|    ent_coef_loss   | -9.82    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 4980     |
+---------------------------------
+Episode completed: length=280, reward=-279.000 (total episodes: 5)
+Episode completed: length=274, reward=-273.000 (total episodes: 6)
+Episode completed: length=500, reward=-500.000 (total episodes: 7)
+Episode completed: length=266, reward=-265.000 (total episodes: 8)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 333      |
+|    ep_rew_mean     | -332     |
+|    success_rate    | 0.75     |
+| time/              |          |
+|    episodes        | 8        |
+|    fps             | 12       |
+|    time_elapsed    | 252      |
+|    total_timesteps | 3064     |
+| train/             |          |
+|    actor_loss      | -75.1    |
+|    critic_loss     | 0.386    |
+|    ent_coef        | 0.117    |
+|    ent_coef_loss   | -8.67    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 7640     |
+---------------------------------
+Episode completed: length=255, reward=-254.000 (total episodes: 9)
+Episode completed: length=264, reward=-263.000 (total episodes: 10)
+Episode completed: length=233, reward=-232.000 (total episodes: 11)
+Episode completed: length=254, reward=-253.000 (total episodes: 12)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 306      |
+|    ep_rew_mean     | -305     |
+|    success_rate    | 0.833    |
+| time/              |          |
+|    episodes        | 12       |
+|    fps             | 12       |
+|    time_elapsed    | 334      |
+|    total_timesteps | 4080     |
+| train/             |          |
+|    actor_loss      | -67.8    |
+|    critic_loss     | 0.406    |
+|    ent_coef        | 0.0669   |
+|    ent_coef_loss   | -5.56    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 10180    |
+---------------------------------
+Episode completed: length=262, reward=-261.000 (total episodes: 13)
+Episode completed: length=287, reward=-286.000 (total episodes: 14)
+Episode completed: length=238, reward=-237.000 (total episodes: 15)
+Episode completed: length=232, reward=-231.000 (total episodes: 16)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 293      |
+|    ep_rew_mean     | -292     |
+|    success_rate    | 0.875    |
+| time/              |          |
+|    episodes        | 16       |
+|    fps             | 12       |
+|    time_elapsed    | 436      |
+|    total_timesteps | 5328     |
+| train/             |          |
+|    actor_loss      | -58.2    |
+|    critic_loss     | 0.152    |
+|    ent_coef        | 0.051    |
+|    ent_coef_loss   | -0.272   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 13300    |
+---------------------------------
+Episode completed: length=279, reward=-278.000 (total episodes: 17)
+Episode completed: length=500, reward=-500.000 (total episodes: 18)
+Episode completed: length=313, reward=-312.000 (total episodes: 19)
+Episode completed: length=245, reward=-244.000 (total episodes: 20)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 301      |
+|    ep_rew_mean     | -301     |
+|    success_rate    | 0.85     |
+| time/              |          |
+|    episodes        | 20       |
+|    fps             | 12       |
+|    time_elapsed    | 534      |
+|    total_timesteps | 6520     |
+| train/             |          |
+|    actor_loss      | -49.7    |
+|    critic_loss     | 0.189    |
+|    ent_coef        | 0.0537   |
+|    ent_coef_loss   | 0.763    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 16280    |
+---------------------------------
+Episode completed: length=248, reward=-247.000 (total episodes: 21)
+Episode completed: length=500, reward=-500.000 (total episodes: 22)
+Episode completed: length=245, reward=-244.000 (total episodes: 23)
+Episode completed: length=500, reward=-500.000 (total episodes: 24)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 313      |
+|    ep_rew_mean     | -313     |
+|    success_rate    | 0.792    |
+| time/              |          |
+|    episodes        | 24       |
+|    fps             | 12       |
+|    time_elapsed    | 653      |
+|    total_timesteps | 7980     |
+| train/             |          |
+|    actor_loss      | -40.8    |
+|    critic_loss     | 0.172    |
+|    ent_coef        | 0.0531   |
+|    ent_coef_loss   | -0.164   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 19940    |
+---------------------------------
+Episode completed: length=244, reward=-243.000 (total episodes: 25)
+Episode completed: length=247, reward=-246.000 (total episodes: 26)
+Episode completed: length=258, reward=-257.000 (total episodes: 27)
+Episode completed: length=264, reward=-263.000 (total episodes: 28)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 305      |
+|    ep_rew_mean     | -304     |
+|    success_rate    | 0.821    |
+| time/              |          |
+|    episodes        | 28       |
+|    fps             | 12       |
+|    time_elapsed    | 744      |
+|    total_timesteps | 9036     |
+| train/             |          |
+|    actor_loss      | -33.7    |
+|    critic_loss     | 0.169    |
+|    ent_coef        | 0.051    |
+|    ent_coef_loss   | -0.322   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 22580    |
+---------------------------------
+ROBOMIMIC WARNING(
+    No private macro file found!
+    It is recommended to use a private macro file
+    To setup, run: python /global/home/users/r112358/robocasa/robomimic/robomimic/scripts/setup_macros.py
+)
+
+============= Initialized Observation Utils with Obs Spec =============
+
+using obs modality: low_dim with keys: ['robot0_gripper_qpos', 'robot0_base_pos', 'robot0_base_quat', 'robot0_base_to_eef_pos', 'robot0_base_to_eef_quat']
+using obs modality: rgb with keys: ['robot0_agentview_left_image', 'robot0_agentview_right_image', 'robot0_eye_in_hand_image']
+using obs modality: depth with keys: []
+using obs modality: scan with keys: []
+WARNING: mimicgen environments not imported since mimicgen is not installed!
+[92mKitchenEnvMeta.__init__[0m
+[PnPCounterToCab] Main object groups: ['tomato']
+[PnPCounterToCab] Counter distractor object groups: ['ketchup']
+[PnPCounterToCab] Cabinet distractor object groups: ['eggplant']
+Created environment with name PnPCounterToCab
+Action size is 12
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.5.0
+    Installed environment version: 1.5.2
+)
+env class: <class 'gymnasium.wrappers.common.TimeLimit'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'gymnasium.wrappers.common.TimeLimit'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'gymnasium.utils.record_constructor.RecordConstructorArgs'>, <class 'object'>)
+Is instance: True
+env class: <class 'stable_baselines3.common.monitor.Monitor'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'stable_baselines3.common.monitor.Monitor'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
+Is instance: True
+ROBOMIMIC WARNING(
+    No private macro file found!
+    It is recommended to use a private macro file
+    To setup, run: python /global/home/users/r112358/robocasa/robomimic/robomimic/scripts/setup_macros.py
+)
+
+============= Initialized Observation Utils with Obs Spec =============
+
+using obs modality: low_dim with keys: ['robot0_gripper_qpos', 'robot0_base_pos', 'robot0_base_quat', 'robot0_base_to_eef_pos', 'robot0_base_to_eef_quat']
+using obs modality: rgb with keys: ['robot0_agentview_left_image', 'robot0_agentview_right_image', 'robot0_eye_in_hand_image']
+using obs modality: depth with keys: []
+using obs modality: scan with keys: []
+WARNING: mimicgen environments not imported since mimicgen is not installed!
+[92mKitchenEnvMeta.__init__[0m
+[PnPCounterToCab] Main object groups: ['tomato']
+[PnPCounterToCab] Counter distractor object groups: ['ketchup']
+[PnPCounterToCab] Cabinet distractor object groups: ['eggplant']
+Created environment with name PnPCounterToCab
+Action size is 12
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.5.0
+    Installed environment version: 1.5.2
+)
+env class: <class 'gymnasium.wrappers.common.TimeLimit'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'gymnasium.wrappers.common.TimeLimit'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'gymnasium.utils.record_constructor.RecordConstructorArgs'>, <class 'object'>)
+Is instance: True
+env class: <class 'stable_baselines3.common.monitor.Monitor'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'stable_baselines3.common.monitor.Monitor'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
+Is instance: True
+ROBOMIMIC WARNING(
+    No private macro file found!
+    It is recommended to use a private macro file
+    To setup, run: python /global/home/users/r112358/robocasa/robomimic/robomimic/scripts/setup_macros.py
+)
+
+============= Initialized Observation Utils with Obs Spec =============
+
+using obs modality: low_dim with keys: ['robot0_gripper_qpos', 'robot0_base_pos', 'robot0_base_quat', 'robot0_base_to_eef_pos', 'robot0_base_to_eef_quat']
+using obs modality: rgb with keys: ['robot0_agentview_left_image', 'robot0_agentview_right_image', 'robot0_eye_in_hand_image']
+using obs modality: depth with keys: []
+using obs modality: scan with keys: []
+WARNING: mimicgen environments not imported since mimicgen is not installed!
+[92mKitchenEnvMeta.__init__[0m
+[PnPCounterToCab] Main object groups: ['tomato']
+[PnPCounterToCab] Counter distractor object groups: ['ketchup']
+[PnPCounterToCab] Cabinet distractor object groups: ['eggplant']
+Created environment with name PnPCounterToCab
+Action size is 12
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.5.0
+    Installed environment version: 1.5.2
+)
+env class: <class 'gymnasium.wrappers.common.TimeLimit'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'gymnasium.wrappers.common.TimeLimit'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'gymnasium.utils.record_constructor.RecordConstructorArgs'>, <class 'object'>)
+Is instance: True
+env class: <class 'stable_baselines3.common.monitor.Monitor'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'stable_baselines3.common.monitor.Monitor'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
+Is instance: True
+ROBOMIMIC WARNING(
+    No private macro file found!
+    It is recommended to use a private macro file
+    To setup, run: python /global/home/users/r112358/robocasa/robomimic/robomimic/scripts/setup_macros.py
+)
+
+============= Initialized Observation Utils with Obs Spec =============
+
+using obs modality: low_dim with keys: ['robot0_gripper_qpos', 'robot0_base_pos', 'robot0_base_quat', 'robot0_base_to_eef_pos', 'robot0_base_to_eef_quat']
+using obs modality: rgb with keys: ['robot0_agentview_left_image', 'robot0_agentview_right_image', 'robot0_eye_in_hand_image']
+using obs modality: depth with keys: []
+using obs modality: scan with keys: []
+WARNING: mimicgen environments not imported since mimicgen is not installed!
+[92mKitchenEnvMeta.__init__[0m
+[PnPCounterToCab] Main object groups: ['tomato']
+[PnPCounterToCab] Counter distractor object groups: ['ketchup']
+[PnPCounterToCab] Cabinet distractor object groups: ['eggplant']
+Created environment with name PnPCounterToCab
+Action size is 12
+ROBOMIMIC WARNING(
+    Dataset and installed environment version mismatch!
+    Dataset environment version: 1.5.0
+    Installed environment version: 1.5.2
+)
+env class: <class 'gymnasium.wrappers.common.TimeLimit'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'gymnasium.wrappers.common.TimeLimit'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'gymnasium.utils.record_constructor.RecordConstructorArgs'>, <class 'object'>)
+Is instance: True
+env class: <class 'stable_baselines3.common.monitor.Monitor'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'stable_baselines3.common.monitor.Monitor'>, <class 'gymnasium.core.Wrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
+Is instance: True

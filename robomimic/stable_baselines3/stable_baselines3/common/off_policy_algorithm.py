@@ -714,6 +714,15 @@ class OffPolicyAlgorithm(BaseAlgorithm):
                                 obs = data["obs"]
                                 action = data["action"].reshape(-1)
                                 self.label_buffer.add(obs, action, label)
+                        elif self.reward_type == "gail":
+                            for data in self.trajectory_cache[idx]:
+                                obs = data["obs"]
+                                action = data["action"].reshape(-1)
+                                self.label_buffer.add(obs, action, 0)
+                        elif self.reward_type == "sors":
+                            self.label_buffer.add(self.trajectory_cache[idx])
+                        elif self.reward_type == "sasr":
+                            self.label_buffer.add(self.trajectory_cache[idx], label)
                         elif self.reward_type == "q_reward":
                             self.label_buffer.add(self.trajectory_cache[idx])
                         else:

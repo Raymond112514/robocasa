@@ -1,0 +1,21 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+usage: train_residual_shaped.py [-h] [--name NAME] [--use_wandb] [--lang LANG]
+                                [--num_env NUM_ENV] [--lr LR]
+                                [--batch_size BATCH_SIZE] [--tau TAU]
+                                [--train_freq TRAIN_FREQ] [--ep_train_freq]
+                                [--utd UTD] [--activation ACTIVATION]
+                                [--use_layer_norm USE_LAYER_NORM]
+                                [--net_arch NET_ARCH [NET_ARCH ...]]
+                                [--discount DISCOUNT] [--ent_coef ENT_COEF]
+                                [--target_ent TARGET_ENT]
+                                [--init_rollouts INIT_ROLLOUTS]
+                                [--offline_mix_ratio OFFLINE_MIX_RATIO]
+                                [--n_critics N_CRITICS]
+                                [--standard_gauss_init]
+                                [--residual_scale RESIDUAL_SCALE]
+                                [--reward_scale REWARD_SCALE]
+                                [--save_name SAVE_NAME] [--seed SEED]
+train_residual_shaped.py: error: argument --seed: invalid int value: '0,'

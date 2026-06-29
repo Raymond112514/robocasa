@@ -16,8 +16,8 @@ from matplotlib import cm
 
 import sys
 
-sys.path.insert(0, "/home/raymond112514/robocasa/robomimic/stable_baselines3")
-sys.path.insert(1, "/home/raymond112514/robocasa/robomimic")
+sys.path.insert(0, "/global/home/users/r112358/robocasa/robomimic/stable_baselines3")
+sys.path.insert(1, "/global/home/users/r112358/robocasa/robomimic")
 from stable_baselines3 import SAC
 from stable_baselines3.common.callbacks import BaseCallback
 from stable_baselines3.common.env_util import make_vec_env
@@ -32,15 +32,14 @@ import robomimic.utils.file_utils as FileUtils
 from robomimic.config import config_factory
 from robocasa_wrapper import PolicyEnvWrapper, RobocasaGymEnvWrapper
 
-sys.path.append("/home/raymond112514/robocasa/robomimic/classifier")
+sys.path.append("/global/home/users/r112358/robocasa/robomimic/classifier")
 from classifier import Classifier
 from buffer import LabelBuffer
 
 MAX_STEPS = 500
 
-CHECKPOINT_PATH = "/home/raymond112514/robocasa/robomimic/expdata/robocasa/bc_xfmr/02-03-pnpcountertocab_3000/seed_123_ds_PnPCounterToCab-mg-3000/20260203192237/bc_transformer_weights/model_epoch_1000.pth"
-CONFIG_PATH = "/home/raymond112514/tmp/banana.json"
-
+CHECKPOINT_PATH = "/global/scratch/users/r112358/robocasa_weights/model_epoch_1000.pth"
+CONFIG_PATH = "/global/scratch/users/r112358/robocasa_weights/tomato.json"
 
 def project_3d_to_2d(
     sim, pos_3d, camera_name="robot0_agentview_left", img_height=256, img_width=256
@@ -177,7 +176,7 @@ def collect_rollouts(model, env, num_rollouts, max_steps, log_data=False):
         is_success = np.zeros(env.num_envs, dtype=bool)
         for _ in range(max_steps):
             action, _ = model.predict(obs, deterministic=False)
-            action *= 0.001
+#            action *= 0.001
             env.step_async(action)
             next_obs, reward, done, info = env.step_wait()
             if log_data:
@@ -600,9 +599,10 @@ def main(args):
             project="robocasa_residual",
             name=args.name,
             monitor_gym=True,
-            group="robocasa-residual",
+            group="prvm",
             save_code=True,
             config=vars(args),
+            dir="/global/scratch/users/r112358"
         )
 
     num_env = args.num_env
@@ -671,7 +671,7 @@ def main(args):
     else:
         vec_env = make_vec_env(make_env, n_envs=num_env, vec_env_cls=DummyVecEnv)
 
-    base_dir = f"/home/raymond112514/robocasa/robomimic/visualizations/{args.save_name}"
+    base_dir = f"/global/scratch/users/r112358/visualizations/{args.save_name}"
     videos_dir = os.path.join(base_dir, "videos")
     eval_plots_dir = os.path.join(base_dir, "eval_plots")
     os.makedirs(videos_dir, exist_ok=True)
@@ -737,7 +737,7 @@ def main(args):
             target_entropy="auto" if args.target_ent == -1 else args.target_ent,
             use_sde=False,
             sde_sample_freq=-1,
-            tensorboard_log=f"./logs/sac_robocasa/",
+            tensorboard_log=f"/global/scratch/users/r112358/logs/sac_robocasa/",
             verbose=1,
             policy_kwargs=policy_kwargs,
             replay_buffer_kwargs=replay_buffer_kwargs,

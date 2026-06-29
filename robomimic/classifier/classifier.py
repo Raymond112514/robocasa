@@ -70,7 +70,6 @@ class Classifier(nn.Module):
             logits = -F.softplus(-logits)
             return logits
         elif self.classifier_type == "gail":
-            # print(f"Using gail reward")
             return F.softplus(logits)
         elif self.classifier_type == "prob":
             logits = torch.sigmoid(logits)

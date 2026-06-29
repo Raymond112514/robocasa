@@ -26,7 +26,7 @@ from robomimic.envs.wrappers import EnvWrapper
 
 import sys
 
-sys.path.insert(0, "/home/raymond112514/robocasa/robomimic/stable_baselines3")
+sys.path.insert(0, "/global/home/users/r112358/robocasa/robomimic/stable_baselines3")
 from stable_baselines3.common.vec_env import VecEnvWrapper
 import gymnasium
 from gymnasium import spaces
@@ -133,9 +133,10 @@ class PolicyEnvWrapper(VecEnvWrapper):
         ckpt_dict = FileUtils.maybe_dict_from_checkpoint(ckpt_path=checkpoint_path)
         model.deserialize(ckpt_dict["model"])
 
-        lang_encoder = LangUtils.LangEncoder(device=device)
+        # Create ONE shared lang encoder for trainset and all policies (saves ~15GB memory)
+        shared_lang_encoder = LangUtils.LangEncoder(device=device)
         trainset, _ = TrainUtils.load_data_for_training(
-            config, obs_keys=shape_meta["all_obs_keys"], lang_encoder=lang_encoder
+            config, obs_keys=shape_meta["all_obs_keys"], lang_encoder=shared_lang_encoder
         )
 
         obs_normalization_stats = None
@@ -155,13 +156,13 @@ class PolicyEnvWrapper(VecEnvWrapper):
             )
             policy_model.deserialize(ckpt_dict["model"])
 
-            policy_lang_encoder = LangUtils.LangEncoder(device=device)
-
+            # Reuse shared lang encoder instead of creating a new one for each policy
+            # Safe to share since it's inference-only and all policies use the same language
             policy = RolloutPolicy(
                 policy_model,
                 obs_normalization_stats=obs_normalization_stats,
                 action_normalization_stats=action_normalization_stats,
-                lang_encoder=policy_lang_encoder,
+                lang_encoder=shared_lang_encoder,
             )
             self.policies.append(policy)
 
@@ -192,10 +193,25 @@ class PolicyEnvWrapper(VecEnvWrapper):
         last_obs_dicts = self.venv.get_attr("last_obs_dict", indices=None)
         self.is_success = self.is_success | (rewards == 0.0)
 
+        # Only store frames if videos_dir is set (saves memory)
+        if self.videos_dir is not None:
+            for env_idx in range(self.num_env):
+                self.frames[env_idx].append(
+                    last_obs_dicts[env_idx]["robot0_agentview_left_image"][-1]
+                )
+
         for env_idx in range(self.num_env):
-            self.frames[env_idx].append(
-                last_obs_dicts[env_idx]["robot0_agentview_left_image"][-1]
-            )
+            if dones[env_idx] and env_idx < len(infos) and self.encoded_obs is not None:
+                prev_encoded = torch.tensor(
+                    self.encoded_obs[env_idx], device=self.device, dtype=torch.float32
+                )
+                prev_base_action = torch.tensor(
+                    self.base_actions[env_idx], device=self.device, dtype=torch.float32
+                )
+                terminal_obs_vec = torch.cat(
+                    [prev_encoded, prev_base_action], dim=0
+                ).cpu().numpy()
+                infos[env_idx]["terminal_observation"] = terminal_obs_vec
 
         obs_with_base_actions = []
         for env_idx in range(self.num_env):
@@ -203,7 +219,7 @@ class PolicyEnvWrapper(VecEnvWrapper):
             lang = self.lang
 
             if env_idx < len(last_obs_dicts) and last_obs_dicts[env_idx] is not None:
-                obs_dict = last_obs_dicts[env_idx]  # s_{t+1}
+                obs_dict = last_obs_dicts[env_idx]  # s_{t+1} (or s_0 of new ep if done)
             else:
                 obs_dict = self.obs_dicts[env_idx]
 
@@ -231,11 +247,6 @@ class PolicyEnvWrapper(VecEnvWrapper):
             if obs_dict is not None:
                 self.obs_dicts[env_idx] = obs_dict
 
-            if dones[env_idx] and env_idx < len(infos):
-                infos[env_idx]["terminal_observation"] = obs_with_base_actions[
-                    env_idx
-                ].copy()
-
         return np.array(obs_with_base_actions), rewards, dones, infos
 
     def reset(self):
@@ -244,10 +255,12 @@ class PolicyEnvWrapper(VecEnvWrapper):
         self.is_success = np.array([False] * self.num_env)
         obs = self.venv.reset()
         last_obs_dicts = self.venv.get_attr("last_obs_dict", indices=None)
-        for env_idx in range(self.num_env):
-            self.frames[env_idx].append(
-                last_obs_dicts[env_idx]["robot0_agentview_left_image"][-1]
-            )
+        # Only store frames if videos_dir is set (saves memory)
+        if self.videos_dir is not None:
+            for env_idx in range(self.num_env):
+                self.frames[env_idx].append(
+                    last_obs_dicts[env_idx]["robot0_agentview_left_image"][-1]
+                )
 
         obs_with_base_actions = []
         self.base_actions = []
@@ -302,3 +315,4 @@ class PolicyEnvWrapper(VecEnvWrapper):
             if file.endswith(".mp4")
         ]
         return (max(idx) + 1) % 200 if idx else 0
+

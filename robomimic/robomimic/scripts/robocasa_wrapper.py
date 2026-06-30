@@ -184,6 +184,11 @@ class PolicyEnvWrapper(VecEnvWrapper):
         self.frames = [[] for _ in range(num_env)]
         self.is_success = np.array([False] * num_env)
 
+    def get_base_action_flat(self):
+        if self.base_actions is None:
+            return None
+        return np.asarray(self.base_actions, dtype=np.float32)
+
     def step_async(self, residual_actions):
         final_actions = self.base_actions + self.residual_scale * residual_actions
         self.venv.step_async(final_actions)

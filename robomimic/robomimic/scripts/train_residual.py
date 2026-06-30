@@ -30,8 +30,9 @@ from robocasa_wrapper import PolicyEnvWrapper, RobocasaGymEnvWrapper
 
 MAX_STEPS = 500
 
-CHECKPOINT_PATH = "/global/scratch/users/r112358/robocasa_weights/model_epoch_1000.pth"
-CONFIG_PATH = "/global/scratch/users/r112358/robocasa_weights/tomato.json"
+WEIGHTS_DIR = "/home/raymond112514/robocasa/robocasa_weights"
+CHECKPOINT_PATH = os.path.join(WEIGHTS_DIR, "model_epoch_1000.pth")
+CONFIG_PATH = os.path.join(WEIGHTS_DIR, "tomato.json")
 
 
 def init_zero_residual_weights(model):
@@ -244,7 +245,7 @@ def main(args):
             group="base",
             save_code=True,
             config=vars(args),
-            dir="/global/scratch/users/r112358"
+            dir="/home/raymond112514/robocasa"
         )
 
     num_env = args.num_env
@@ -313,7 +314,7 @@ def main(args):
     else:
         vec_env = make_vec_env(make_env, n_envs=num_env, vec_env_cls=DummyVecEnv)
 
-    base_dir = f"/global/scratch/users/r112358/visualizations/{args.save_name}"
+    base_dir = f"/home/raymond112514/robocasa/visualizations/{args.save_name}"
     videos_dir = os.path.join(base_dir, "videos")
     os.makedirs(videos_dir, exist_ok=True)
 
@@ -373,7 +374,7 @@ def main(args):
             target_entropy="auto" if args.target_ent == -1 else args.target_ent,
             use_sde=False,
             sde_sample_freq=-1,
-            tensorboard_log=f"/global/scratch/users/r112358/logs/sac_robocasa/",
+            tensorboard_log="/home/raymond112514/robocasa/logs/sac_robocasa/",
             verbose=1,
             policy_kwargs=policy_kwargs,
             replay_buffer_kwargs=replay_buffer_kwargs,
